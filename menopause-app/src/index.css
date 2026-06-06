@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #fdf4f8;
+  --color-primary-100: #fce8f1;
+  --color-primary-200: #f9d0e3;
+  --color-primary-300: #f4a8cb;
+  --color-primary-400: #ec72a8;
+  --color-primary-500: #e04488;
+  --color-primary-600: #c9266a;
+  --color-primary-700: #a81a55;
+  --color-primary-800: #8b1947;
+  --color-primary-900: #741a3f;
+
+  --color-accent-50: #f0f9fa;
+  --color-accent-100: #d9f0f2;
+  --color-accent-200: #b7e2e6;
+  --color-accent-300: #86ccd4;
+  --color-accent-400: #4fadb9;
+  --color-accent-500: #35919e;
+  --color-accent-600: #2f7584;
+  --color-accent-700: #2c606d;
+  --color-accent-800: #2b505a;
+  --color-accent-900: #27444d;
+
+  --color-warm-50: #fef8f3;
+  --color-warm-100: #fdeee0;
+  --color-warm-200: #fad9bd;
+  --color-warm-300: #f6be8f;
+  --color-warm-400: #f0995c;
+  --color-warm-500: #ec7a36;
+  --color-warm-600: #dd612c;
+  --color-warm-700: #b84b26;
+  --color-warm-800: #933d25;
+  --color-warm-900: #773422;
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-primary-50 text-gray-800 antialiased;
+  }
+}
