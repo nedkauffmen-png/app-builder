@@ -341,4 +341,26 @@ class FirebaseService {
 
     await batch.commit();
   }
+
+  // ─── Combat Loot Payout ───────────────────────────────────────────────────
+
+  /// Atomically adds combat salvage rewards to the player's resource counts.
+  /// Uses [FieldValue.increment] to avoid overwrite races with other write paths.
+  Future<void> addResources(
+    String playerId,
+    Map<String, int> resources,
+  ) async {
+    final credits = resources['credits'] ?? 0;
+    final alloys = resources['alloys'] ?? 0;
+    final fuel = resources['fuel'] ?? 0;
+
+    if (credits == 0 && alloys == 0 && fuel == 0) return;
+
+    final updates = <String, dynamic>{};
+    if (credits != 0) updates['credits'] = FieldValue.increment(credits);
+    if (alloys != 0) updates['alloys'] = FieldValue.increment(alloys);
+    if (fuel != 0) updates['fuel'] = FieldValue.increment(fuel);
+
+    await _db.collection(_players).doc(playerId).update(updates);
+  }
 }

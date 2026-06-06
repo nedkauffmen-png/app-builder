@@ -2,19 +2,28 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'models/blueprint_model.dart';
+import 'models/sector_model.dart';
 import 'providers/game_state_provider.dart';
 import 'screens/dashboard_screen.dart';
 import 'screens/logistics_screen.dart';
+import 'screens/ship_yard_screen.dart';
+import 'screens/galaxy_map_screen.dart';
 import 'screens/hub_screen.dart';
+import 'screens/combat_terminal_screen.dart';
 import 'theme/app_theme.dart';
 
-// ─── Router ────────────────────────────────────────────────────────────────
+// ─── Router Definition ─────────────────────────────────────────────────────
 
 final _router = GoRouter(
   initialLocation: '/dashboard',
   routes: [
+    // ── Main shell (5-tab bottom nav) ─────────────────────────────────────
     ShellRoute(
-      builder: (context, state, child) => _AppShell(child: child),
+      builder: (context, state, child) => _AppShell(
+        currentLocation: state.uri.path,
+        child: child,
+      ),
       routes: [
         GoRoute(
           path: '/dashboard',
@@ -27,11 +36,34 @@ final _router = GoRouter(
               const NoTransitionPage(child: LogisticsScreen()),
         ),
         GoRoute(
+          path: '/shipyard',
+          pageBuilder: (context, state) =>
+              const NoTransitionPage(child: ShipYardScreen()),
+        ),
+        GoRoute(
+          path: '/galaxy',
+          pageBuilder: (context, state) =>
+              const NoTransitionPage(child: GalaxyMapScreen()),
+        ),
+        GoRoute(
           path: '/hub',
           pageBuilder: (context, state) =>
               const NoTransitionPage(child: HubScreen()),
         ),
       ],
+    ),
+
+    // ── Combat Terminal (full-screen, no bottom nav) ───────────────────────
+    GoRoute(
+      path: '/combat',
+      builder: (context, state) {
+        final extra = state.extra as Map<String, dynamic>? ?? {};
+        final fleet = extra['fleet'] as BlueprintModel? ??
+            BlueprintModel.defaultBlueprint;
+        final sector = extra['sector'] as SectorModel? ??
+            SectorModel.galaxyMap.first;
+        return CombatTerminalScreen(playerFleet: fleet, sector: sector);
+      },
     ),
   ],
 );
@@ -57,30 +89,28 @@ class GalaxyFleetApp extends ConsumerWidget {
       theme: AppTheme.dark,
       routerConfig: _router,
       debugShowCheckedModeBanner: false,
-      builder: (context, child) {
-        return MediaQuery(
-          // Prevent system font-size scaling from breaking layouts.
-          data: MediaQuery.of(context).copyWith(
-            textScaler: TextScaler.linear(
-              MediaQuery.of(context).textScaler.scale(1.0).clamp(0.85, 1.15),
-            ),
+      builder: (context, child) => MediaQuery(
+        data: MediaQuery.of(context).copyWith(
+          textScaler: TextScaler.linear(
+            MediaQuery.of(context).textScaler.scale(1.0).clamp(0.85, 1.15),
           ),
-          child: child!,
-        );
-      },
+        ),
+        child: child!,
+      ),
     );
   }
 }
 
-// ─── App Shell (Bottom Nav) ────────────────────────────────────────────────
+// ─── App Shell ─────────────────────────────────────────────────────────────
 
 class _AppShell extends StatelessWidget {
+  final String currentLocation;
   final Widget child;
-  const _AppShell({required this.child});
+
+  const _AppShell({required this.currentLocation, required this.child});
 
   @override
   Widget build(BuildContext context) {
-    final location = GoRouterState.of(context).uri.path;
     return Scaffold(
       body: child,
       bottomNavigationBar: Column(
@@ -88,7 +118,7 @@ class _AppShell extends StatelessWidget {
         children: [
           Container(height: 1, color: AppTheme.bgCardBorder),
           NavigationBar(
-            selectedIndex: _indexForPath(location),
+            selectedIndex: _indexFor(currentLocation),
             onDestinationSelected: (i) => _navigate(context, i),
             destinations: const [
               NavigationDestination(
@@ -102,6 +132,16 @@ class _AppShell extends StatelessWidget {
                 label: 'Logistics',
               ),
               NavigationDestination(
+                icon: Icon(Icons.precision_manufacturing_outlined),
+                selectedIcon: Icon(Icons.precision_manufacturing_rounded),
+                label: 'Ship Yard',
+              ),
+              NavigationDestination(
+                icon: Icon(Icons.map_outlined),
+                selectedIcon: Icon(Icons.map_rounded),
+                label: 'Galaxy',
+              ),
+              NavigationDestination(
                 icon: Icon(Icons.groups_outlined),
                 selectedIcon: Icon(Icons.groups_rounded),
                 label: 'Hub',
@@ -113,9 +153,11 @@ class _AppShell extends StatelessWidget {
     );
   }
 
-  int _indexForPath(String path) {
+  int _indexFor(String path) {
     if (path.startsWith('/logistics')) return 1;
-    if (path.startsWith('/hub')) return 2;
+    if (path.startsWith('/shipyard')) return 2;
+    if (path.startsWith('/galaxy')) return 3;
+    if (path.startsWith('/hub')) return 4;
     return 0;
   }
 
@@ -126,6 +168,10 @@ class _AppShell extends StatelessWidget {
       case 1:
         context.go('/logistics');
       case 2:
+        context.go('/shipyard');
+      case 3:
+        context.go('/galaxy');
+      case 4:
         context.go('/hub');
     }
   }
@@ -134,7 +180,6 @@ class _AppShell extends StatelessWidget {
 // ─── Mono Text Style Helper ────────────────────────────────────────────────
 
 extension SciFiTextStyle on TextStyle {
-  TextStyle get orbitron => copyWith(
-        fontFamily: GoogleFonts.orbitron().fontFamily,
-      );
+  TextStyle get orbitron =>
+      copyWith(fontFamily: GoogleFonts.orbitron().fontFamily);
 }

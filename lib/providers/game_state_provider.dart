@@ -103,6 +103,16 @@ class GameStateNotifier extends AsyncNotifier<void> {
     state = const AsyncLoading();
     state = await AsyncValue.guard(() => _svc.seedSampleData());
   }
+
+  // ─── Combat Loot ─────────────────────────────────────────────────────────
+
+  /// Awards combat salvage to the player after a successful battle.
+  Future<void> claimCombatLoot(Map<String, int> loot) async {
+    final uid = _uid;
+    if (uid == null) throw Exception('Not signed in.');
+    state = const AsyncLoading();
+    state = await AsyncValue.guard(() => _svc.addResources(uid, loot));
+  }
 }
 
 final gameStateProvider =
