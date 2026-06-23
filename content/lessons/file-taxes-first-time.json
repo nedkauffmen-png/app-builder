@@ -5,6 +5,7 @@
   "durationMin": 6,
   "difficulty": "beginner",
   "summary": "If you have one W-2 job and no weird situations, filing your federal taxes takes about an hour and is free. Here's the plan.",
+  "xp": 50,
   "tags": ["taxes", "w2", "irs", "first-time"],
   "steps": [
     {
@@ -36,6 +37,17 @@
       "body": "You can pay directly at **irs.gov/payments** (free from your bank account). If you can't pay the full amount, file anyway and set up a **payment plan** online — late filing penalties are much worse than late payment penalties."
     }
   ],
+  "quiz": {
+    "question": "You can't afford to pay your full tax bill. The best move is to:",
+    "options": [
+      "Not file — if you can't pay there's no point",
+      "File on time and set up a payment plan at irs.gov/payments",
+      "File late so you have more time to save up",
+      "Ignore the IRS — they're too busy to track small amounts"
+    ],
+    "correctIndex": 1,
+    "explanation": "Always file on time even if you can't pay. Late-filing penalties are much steeper than late-payment penalties. The IRS has payment plans for people who owe and can't pay immediately."
+  },
   "checklist": [
     "I have all my W-2s and 1099s",
     "I picked a free filing option",

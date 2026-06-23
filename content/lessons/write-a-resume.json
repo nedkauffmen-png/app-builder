@@ -1,0 +1,57 @@
+{
+  "slug": "write-a-resume",
+  "title": "How do I write a resume that gets read?",
+  "category": "career",
+  "durationMin": 5,
+  "difficulty": "beginner",
+  "xp": 50,
+  "summary": "Most resumes are filtered by software before a human sees them. Here's how to write one that actually makes it through.",
+  "tags": ["resume", "job search", "ATS", "career"],
+  "steps": [
+    {
+      "title": "Understand the two-gate system",
+      "body": "Your resume has two audiences:\n\n1. **ATS (applicant tracking software)** — scans for keywords before a human ever sees it. Fancy formatting, tables, and two-column layouts break ATS scans.\n2. **A recruiter with 6 seconds** — skims top-to-bottom for role, company names, and impact numbers.\n\nDesign for both: clean single-column layout, real keywords, and a clear story."
+    },
+    {
+      "title": "Use a clean ATS-friendly template",
+      "body": "The safest formats:\n\n- **Google Docs** → search 'ATS resume template'\n- **Canva's simple templates** (avoid multi-column)\n- **Resume.io or Novoresume free tiers**\n\nStay away from: text boxes, tables, headers/footers, icons inside the document, fancy fonts. Standard fonts: Calibri, Garamond, Arial, Georgia.\n\nTarget: **one page**, unless you have 10+ years of experience."
+    },
+    {
+      "title": "The header — less is more",
+      "body": "You need:\n\n- **Full name** (big, top)\n- **City, State** (not full address)\n- **Email** (professional — firstname.lastname@gmail.com)\n- **Phone**\n- **LinkedIn URL** (clean: linkedin.com/in/yourname)\n- **GitHub or portfolio** (if relevant)\n\nRemove: photos, birth date, marital status, headshots. These invite bias and aren't needed."
+    },
+    {
+      "title": "Bullet points are where you win",
+      "body": "For every job or internship, write 2–4 bullet points using this formula:\n\n**Action verb + what you did + the result (with a number when possible)**\n\nExamples:\n- *\"Managed social media for 3 accounts, growing combined follower count by 40%.\"*\n- *\"Handled 30+ customer service calls daily, maintaining a 4.8/5 satisfaction rating.\"*\n- *\"Built and maintained inventory system reducing stock errors by 15%.\"*\n\nIf you can't find a number, make the action specific: *\"Trained 4 new employees on POS system.\"*"
+    },
+    {
+      "title": "Mirror the job description's language",
+      "body": "ATS scans for exact keywords from the job posting. Before applying:\n\n1. Paste the job description into a word cloud tool (or just read it).\n2. Find the key skills and phrases: \"project management\", \"SQL\", \"customer-facing\", etc.\n3. Use that exact language in your resume where it's honest.\n\nThis is not deception — it's alignment. The ATS is looking for relevance, not creativity."
+    },
+    {
+      "title": "What to put if you have no experience",
+      "body": "Everyone starts with a sparse resume. Here's what counts:\n\n- **Part-time jobs** (retail, food service, babysitting, lawn care) → show reliability and responsibility\n- **Class projects** with a result or deliverable\n- **Volunteer work** — treated identically to paid work on a resume\n- **Relevant skills** (certifications, tools, languages)\n- **Extracurriculars** with a leadership or impact component\n\nA well-formatted one-page resume with honest bullets beats a flashy design with vague claims."
+    }
+  ],
+  "quiz": {
+    "question": "Which of these resume bullet points is best?",
+    "options": [
+      "Responsible for customer service",
+      "Handled customer service well and was very dedicated",
+      "Resolved 25+ customer complaints per shift, maintaining a 4.9/5 rating",
+      "Team player who worked in a fast-paced environment"
+    ],
+    "correctIndex": 2,
+    "explanation": "Strong bullets use a specific action verb + what you did + a measurable result. The other options are vague, generic, or don't show impact."
+  },
+  "checklist": [
+    "My resume is one page and single-column",
+    "Every bullet point starts with an action verb",
+    "At least 2 bullets have a number or specific result",
+    "I removed photos, birth date, and my full address",
+    "I matched the language of at least one job description"
+  ],
+  "disclaimer": "Resume norms vary by industry and country. In the US, one page is standard for under 10 years of experience. Ask someone in your target industry to review it before applying widely.",
+  "relatedSlugs": ["negotiate-your-salary"],
+  "updatedAt": "2025-01-15"
+}

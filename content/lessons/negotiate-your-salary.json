@@ -1,0 +1,56 @@
+{
+  "slug": "negotiate-your-salary",
+  "title": "How do I negotiate my salary?",
+  "category": "career",
+  "durationMin": 5,
+  "difficulty": "beginner",
+  "xp": 50,
+  "summary": "Most people never negotiate — and leave tens of thousands of dollars on the table over a career. Here's how to ask for more without blowing up the offer.",
+  "tags": ["salary", "negotiation", "career", "money"],
+  "steps": [
+    {
+      "title": "Know why you should almost always negotiate",
+      "body": "**73% of employers expect candidates to negotiate.** The initial offer is almost never their best offer.\n\nThe downside risk is very low: a respectful counter-offer has never caused an offer to be rescinded in normal circumstances. The upside is real: a $5,000 difference in starting salary, compounded with raises and future offers, can mean $50,000–$100,000 more over a decade.\n\nEvery year you don't negotiate is a raise you gave back."
+    },
+    {
+      "title": "Do your market research first",
+      "body": "Before any number leaves your mouth, check:\n\n- **Levels.fyi** (tech roles with detailed breakdowns)\n- **Glassdoor & LinkedIn Salary** (broad industry data)\n- **Bureau of Labor Statistics** (government data, free)\n- **Blind** (anonymous salary sharing)\n- Ask people in the industry — salary transparency helps everyone\n\nYou need a number that's defensible, not one you pulled from thin air. Aim for the **75th percentile** of your range."
+    },
+    {
+      "title": "Wait for them to give you a number first",
+      "body": "In an early phone screen, when they ask 'What are your salary expectations?', you can deflect:\n\n> \"I'm flexible on compensation and focused on finding the right role. What's the budgeted range for this position?\"\n\nOnce you have their range, you can anchor from there. If you're forced to give a number, give the top of your researched range — it's far easier to come down than to go up."
+    },
+    {
+      "title": "Get the offer in writing, then counter",
+      "body": "Always get the written offer before negotiating seriously. Never accept on the spot.\n\nScript for the counter:\n\n> \"Thank you so much for this offer — I'm very excited about [Company]. Based on my research into the market rate for this role and my [specific skill/experience], I was hoping we could get to $[X]. Is that something we can make work?\"\n\nThen **stop talking.** Let them respond. Silence feels uncomfortable, but it's your friend here."
+    },
+    {
+      "title": "If they say no on base salary, negotiate benefits",
+      "body": "Salary isn't the only variable. If they're stuck, ask about:\n\n- **Sign-on bonus** (one-time, often easier for them to approve)\n- **Additional vacation days** (often has no budget impact)\n- **Remote work flexibility**\n- **Earlier performance review** (3 months instead of 12, with raise potential)\n- **Professional development budget**\n- **Equity / stock options**\n\nSay: \"I understand the base is firm. Would you be open to [specific benefit]?\""
+    },
+    {
+      "title": "After you accept, keep a record",
+      "body": "Save every email about your compensation. When annual review time comes:\n\n- Document your wins and impact throughout the year (don't wait)\n- Use that same research to anchor your raise ask\n- The best time to negotiate your next raise is 6 months before your review, not the day of\n\nCareer earnings are a long game. Every negotiation you have makes the next one easier."
+    }
+  ],
+  "quiz": {
+    "question": "You just received a job offer. The best first move is to:",
+    "options": [
+      "Accept immediately so they don't rescind it",
+      "Decline — negotiating feels rude",
+      "Ask for time to review, then submit a written counter-offer",
+      "Negotiate on the spot over the phone"
+    ],
+    "correctIndex": 2,
+    "explanation": "Always get the offer in writing and take time to prepare your counter. Asking for 24-48 hours is professional, expected, and gives you time to research and write a clear, confident counter."
+  },
+  "checklist": [
+    "I researched market rates on at least 2 sources",
+    "I have a specific number I'm ready to ask for",
+    "I've practiced my counter-offer script out loud",
+    "I asked for time to review before accepting"
+  ],
+  "disclaimer": "Negotiation norms vary by industry, company size, and country. Government jobs often have rigid pay bands with less flexibility than private sector. Use judgment based on the specific context.",
+  "relatedSlugs": ["write-a-resume"],
+  "updatedAt": "2025-01-15"
+}

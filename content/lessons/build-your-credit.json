@@ -1,0 +1,56 @@
+{
+  "slug": "build-your-credit",
+  "title": "How do I build credit from scratch?",
+  "category": "money",
+  "durationMin": 4,
+  "difficulty": "beginner",
+  "xp": 50,
+  "summary": "Your credit score affects your rent, interest rates, car insurance, and even job applications. Here's how to build it — starting with nothing.",
+  "tags": ["credit", "credit score", "credit card", "personal finance"],
+  "steps": [
+    {
+      "title": "Check your credit score right now (free, no impact)",
+      "body": "Go to **Credit Karma** (free) or **Experian.com** (free). Check all three bureaus — Experian, TransUnion, and Equifax. If you're new to credit, you may get 'no file' or a score below 600. That's normal.\n\nDon't pay for credit monitoring — the free services are enough for most people."
+    },
+    {
+      "title": "Understand what actually moves the score",
+      "body": "Your FICO score is made up of:\n\n- **35% Payment history** — pay on time, every time. This is the biggest lever.\n- **30% Amounts owed** — keep balances below 30% of your credit limit (below 10% is ideal)\n- **15% Length of history** — older accounts help; don't close your oldest card\n- **10% New credit** — applying for new cards causes a small, temporary dip\n- **10% Credit mix** — having a mix (card + loan) helps a little\n\nThe two that matter most: pay on time and keep utilization low."
+    },
+    {
+      "title": "Open a secured or starter credit card",
+      "body": "If you have no credit history:\n\n- **Secured credit card** — you deposit $200–500 as collateral; that becomes your limit. After 6–12 months of on-time payments, you can graduate to a regular card. Discover it® Secured and Capital One Secured are well-rated.\n- **Starter unsecured cards** — Discover it® Student, Capital One Platinum — designed for low/no credit\n- **Authorized user** — ask a parent or trusted person to add you to their old account; their history can boost yours\n\nAvoid store cards and cards with high annual fees when starting out."
+    },
+    {
+      "title": "Set up autopay — this is non-negotiable",
+      "body": "One missed payment can drop your score 50–100 points and stay on your report for 7 years.\n\n**Set up autopay for the minimum payment** on every card as a safety net. Then pay the full balance manually each month on top of that.\n\nYou only need to pay the minimum to protect your score — but carrying a balance costs you interest, so pay it off every month when you can."
+    },
+    {
+      "title": "Keep utilization under 30%",
+      "body": "If your credit limit is $500, don't let your balance go above $150 at any time (not just at statement close — the bureaus sometimes check mid-cycle).\n\nBest practice: use the card for one small recurring purchase (Netflix, coffee) and pay it off automatically every month. That way you're building history without touching the limit."
+    },
+    {
+      "title": "Check your report for errors",
+      "body": "Go to **AnnualCreditReport.com** (the only federally mandated free report). You're entitled to one free report per bureau per year.\n\nLook for:\n- Accounts you didn't open (identity theft flag)\n- Late payments that were actually on time\n- Balances listed incorrectly\n\nDispute errors directly with the bureau online. They must investigate within 30 days. Errors are more common than you'd think."
+    }
+  ],
+  "quiz": {
+    "question": "Which factor has the BIGGEST impact on your credit score?",
+    "options": [
+      "How many credit cards you have",
+      "Your income level",
+      "Whether you pay on time",
+      "How often you check your score"
+    ],
+    "correctIndex": 2,
+    "explanation": "Payment history is 35% of your FICO score — the single biggest factor. Your income isn't part of the calculation at all. Checking your own score (a 'soft inquiry') has zero impact."
+  },
+  "checklist": [
+    "I've checked my current credit score for free",
+    "I have at least one credit card with autopay set up",
+    "My utilization is below 30% of my limit",
+    "I've checked AnnualCreditReport.com for errors"
+  ],
+  "disclaimer": "Credit building takes 6–12 months to show significant results. Avoid any 'credit repair' services that charge fees — you can dispute errors yourself for free.",
+  "relatedSlugs": ["read-pay-stub", "file-taxes-first-time"],
+  "updatedAt": "2025-01-15"
+}

@@ -5,6 +5,7 @@
   "durationMin": 3,
   "difficulty": "beginner",
   "summary": "Your pay stub answers: where did my money actually go? Here's what each line means, in plain English.",
+  "xp": 50,
   "tags": ["paycheck", "w2", "deductions"],
   "steps": [
     {
