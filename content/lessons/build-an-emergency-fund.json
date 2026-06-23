@@ -1,0 +1,39 @@
+{
+  "slug": "build-an-emergency-fund",
+  "title": "How do I build an emergency fund?",
+  "category": "Money",
+  "durationMin": 3,
+  "difficulty": "beginner",
+  "emoji": "🛟",
+  "summary": "An emergency fund is the single best financial safety net — even $500 can prevent a crisis from becoming a disaster.",
+  "steps": [
+    {
+      "title": "What counts as an emergency",
+      "body": "Job loss. Medical bill. Car breakdown. Appliance failure. Not: a sale at your favorite store, concert tickets, or a last-minute trip. The fund is for things that would otherwise put you in debt."
+    },
+    {
+      "title": "How much to save",
+      "body": "Mini goal: $1,000. This covers most one-time emergencies. Full goal: 3–6 months of essential expenses (rent + food + utilities + minimums). If your job is unstable or you're self-employed, aim for 6 months. If you have stable employment and a partner's income, 3 months is fine."
+    },
+    {
+      "title": "Where to keep it",
+      "body": "A high-yield savings account (HYSA) at a bank like Marcus, Ally, or SoFi. Currently earning 4–5% APY — better than most traditional savings accounts (0.01%). Separate from your checking account so you don't accidentally spend it."
+    },
+    {
+      "title": "How to build it without feeling it",
+      "body": "Automate a transfer on every payday — even $25 a paycheck adds up. Redirect any windfalls: tax refund, birthday money, work bonus. Sell stuff you don't use. It doesn't have to happen overnight."
+    },
+    {
+      "title": "What to do when you use it",
+      "body": "Use it. That's what it's for. Then immediately set up a plan to refill it. Don't feel guilty — you won the game. The goal is to be back to full within 3–6 months."
+    }
+  ],
+  "checklist": [
+    "Open a high-yield savings account (HYSA)",
+    "Set your mini goal: $1,000",
+    "Set up automatic transfer on payday",
+    "Calculate your full 3-month number",
+    "Keep this account separate from checking"
+  ],
+  "relatedSlugs": ["open-a-bank-account", "build-a-budget", "start-a-401k"]
+}

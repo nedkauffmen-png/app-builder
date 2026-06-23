@@ -1,0 +1,43 @@
+{
+  "slug": "do-laundry-correctly",
+  "title": "How do I do laundry without ruining my clothes?",
+  "category": "Life Admin",
+  "durationMin": 3,
+  "difficulty": "beginner",
+  "emoji": "👕",
+  "summary": "The care labels tell you everything you need to know — here's how to actually read them and stop shrinking your favorite things.",
+  "steps": [
+    {
+      "title": "Read the care label (it's small but important)",
+      "body": "Every garment has a care label inside. Key symbols: Washing machine icon = machine washable. Hand in basin = hand wash only. X over the basin = dry clean only (do NOT machine wash). Numbers inside the machine (30, 40, 60) = maximum water temperature in Celsius."
+    },
+    {
+      "title": "Sorting: the simple version",
+      "body": "Separate into three piles: whites (wash hot to stay bright, can use bleach). Colors/darks (wash cold to prevent fading). Delicates (lingerie, workout wear, anything with 'hand wash' label). New dark clothing should always be washed separately the first time in case dye bleeds."
+    },
+    {
+      "title": "Temperature guide",
+      "body": "Cold (30°C/86°F): most everyday clothes, colors, synthetics, delicates. Doesn't shrink, saves energy, works for most loads. Warm (40°C/104°F): moderately soiled clothes, jeans, towels. Hot (60°C/140°F): whites, bedding, towels (kills bacteria), heavily soiled items. When in doubt: cold."
+    },
+    {
+      "title": "How much detergent",
+      "body": "Less than you think. Most people use 2–3x too much detergent, which leaves residue and can damage your machine over time. Check the line on the cap. For a normal load in a modern HE machine, use the small line, not the large one. Liquid, powder, or pods all work fine."
+    },
+    {
+      "title": "The dryer rules",
+      "body": "Tumble dry low or air dry for: anything with spandex/lycra, knitwear, workout clothes, delicates. High heat is fine for: cotton underwear, socks, sheets, towels. Remove clothes promptly to prevent wrinkles. Clean the lint trap every single time — it's a fire hazard if you don't."
+    },
+    {
+      "title": "Things you should always air dry",
+      "body": "Wool (will shrink dramatically in the dryer). Anything with 'lay flat to dry' label. Athletic/compression wear (heat breaks down elastic). Silk. Bras (heat warps the underwire). When in doubt, air dry — you can always dry it after if needed, but you can't un-shrink it."
+    }
+  ],
+  "checklist": [
+    "Sort laundry into whites, colors, and delicates",
+    "Check care labels on anything you're unsure about",
+    "Use cold water for most loads",
+    "Use the right amount of detergent (less than you think)",
+    "Clean the lint trap before every dryer load"
+  ],
+  "relatedSlugs": ["meal-prep-basics", "grocery-budget", "move-in-checklist"]
+}

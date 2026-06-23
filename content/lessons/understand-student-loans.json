@@ -1,0 +1,44 @@
+{
+  "slug": "understand-student-loans",
+  "title": "How do I manage my student loan repayment?",
+  "category": "Money",
+  "durationMin": 5,
+  "difficulty": "beginner",
+  "emoji": "🎓",
+  "summary": "Student loan repayment has more flexibility than you think — income-driven plans can make them manageable on any salary.",
+  "steps": [
+    {
+      "title": "Know what you owe",
+      "body": "Log in to studentaid.gov with your FSA ID — this shows all your federal student loans, servicers, and balances. For private loans, check the original lender or your credit report. Write down: total balance per loan, interest rate, and servicer name."
+    },
+    {
+      "title": "Federal vs. private loans",
+      "body": "Federal loans (Stafford, PLUS, Perkins) have income-driven repayment options, deferment, and forgiveness programs. Private loans from banks do not — fewer options, harder to manage. Focus strategies differ for each."
+    },
+    {
+      "title": "Income-Driven Repayment (IDR) plans",
+      "body": "Federal loans offer IDR plans that cap your monthly payment at a percentage of your discretionary income: SAVE (Saving on a Valuable Education), PAYE, IBR. These plans can set your payment as low as $0 if your income is low enough. After 20–25 years of payments, remaining balance is forgiven. Apply at studentaid.gov."
+    },
+    {
+      "title": "Public Service Loan Forgiveness (PSLF)",
+      "body": "If you work full-time for a government or qualifying nonprofit, you can get your remaining federal loan balance forgiven after 10 years (120 payments) on an IDR plan. This is one of the most powerful financial tools available — verify your employer qualifies at studentaid.gov/pslf."
+    },
+    {
+      "title": "Refinancing: when it makes sense",
+      "body": "Private refinancing can lower your interest rate — but you lose all federal benefits (IDR plans, PSLF, deferment). Only consider refinancing if: you have high-interest private loans, stable income, and don't need federal protections. Compare rates at Credible or Splash Financial. Never refinance federal loans if you're pursuing PSLF."
+    },
+    {
+      "title": "If you can't make payments",
+      "body": "Don't just stop paying — that leads to default which devastates your credit. For federal loans: apply for deferment (temporary pause, interest may accrue) or forbearance. Income-driven plans can set payments very low. Call your servicer — they have options."
+    }
+  ],
+  "checklist": [
+    "Log into studentaid.gov and see all your federal loans",
+    "Note your loan servicer names and contact info",
+    "Look up income-driven repayment options",
+    "Check if your employer qualifies for PSLF",
+    "Set up autopay (usually 0.25% rate discount)"
+  ],
+  "disclaimer": "Student loan rules change frequently. Check studentaid.gov for current programs and use their loan simulator for personalized projections. This is educational content, not financial advice.",
+  "relatedSlugs": ["build-a-budget", "understand-credit-scores", "build-an-emergency-fund"]
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "file-your-taxes",
+  "title": "How do I file my taxes?",
+  "category": "Money",
+  "durationMin": 5,
+  "difficulty": "beginner",
+  "emoji": "🧾",
+  "summary": "Filing taxes sounds scary but with free tools it takes under an hour for most people.",
+  "steps": [
+    {
+      "title": "Find out if you need to file",
+      "body": "If you earned more than ~$13,850 as a single person in 2023, you need to file. Even if you earned less, filing might get you a refund from withholdings or credits."
+    },
+    {
+      "title": "Gather your documents",
+      "body": "You'll need: your W-2 (from your employer, usually emailed or mailed by Jan 31), any 1099 forms if you freelanced or got interest/dividends, your Social Security Number, and last year's tax return if you have it."
+    },
+    {
+      "title": "Choose your filing method",
+      "body": "Free options: IRS Free File (freefile.irs.gov) works if you earn under $79,000. FreeTaxUSA is free for federal. TurboTax and H&R Block have free tiers for simple returns. For the first time, just pick one and go."
+    },
+    {
+      "title": "Pick your filing status",
+      "body": "Single: not married. Married Filing Jointly: married and filing together. Head of Household: unmarried and supporting a child. Most first-timers are just 'Single'."
+    },
+    {
+      "title": "Enter your income and deductions",
+      "body": "The software walks you through everything. Enter numbers from your W-2 into the matching boxes — it tells you which box to look at. The standard deduction ($13,850 for single filers in 2023) is usually better than itemizing for most people."
+    },
+    {
+      "title": "Review and submit",
+      "body": "Double-check your bank routing and account number if you want a direct deposit refund. E-file for faster processing — refunds typically arrive within 21 days. Print or save a PDF of your return."
+    }
+  ],
+  "checklist": [
+    "W-2 from every employer",
+    "Social Security Number",
+    "Bank account info for direct deposit",
+    "Last year's tax return (if available)",
+    "Any 1099 forms for side income"
+  ],
+  "disclaimer": "This is educational info, not professional tax advice. Complex situations (investments, self-employment, multiple states) benefit from a CPA or enrolled agent.",
+  "relatedSlugs": ["understand-your-paycheck", "open-a-bank-account", "build-a-budget"]
+}

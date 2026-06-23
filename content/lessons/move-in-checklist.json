@@ -1,0 +1,44 @@
+{
+  "slug": "move-in-checklist",
+  "title": "What do I do when I move into a new apartment?",
+  "category": "Housing",
+  "durationMin": 4,
+  "difficulty": "beginner",
+  "emoji": "📦",
+  "summary": "The first 48 hours in a new apartment set you up to get your full security deposit back when you leave.",
+  "steps": [
+    {
+      "title": "Do a move-in inspection immediately",
+      "body": "Before you unpack anything, walk every room with your phone recording. Photograph every scratch, stain, dent, and damage. Get timestamps in the photos. This protects you when you move out — you can't be charged for pre-existing damage."
+    },
+    {
+      "title": "Fill out the move-in condition form",
+      "body": "Most landlords provide this. Fill it out honestly and thoroughly. Submit it to the landlord in writing (email is fine) within 24–72 hours. If they don't provide one, create your own and email it to them with your photos."
+    },
+    {
+      "title": "Test everything",
+      "body": "Turn on every faucet. Flush every toilet. Test every outlet (plug in your phone charger). Run every appliance. Check every lock and window. Test smoke and CO detectors. Report anything broken in writing within the first week."
+    },
+    {
+      "title": "Set up utilities",
+      "body": "Check your lease — which utilities are you responsible for? Common ones: electricity (find your local provider), gas (same), internet (compare providers at your address). You'll need your apartment address, move-in date, and SSN for utility accounts. Request transfer dates before your lease starts."
+    },
+    {
+      "title": "Update your address everywhere",
+      "body": "USPS: submit a mail forwarding form at usps.com. Bank accounts. Driver's license (usually required within 30 days of moving to a new state). Voter registration. Subscriptions and deliveries. Employer HR system."
+    },
+    {
+      "title": "Get to know your building",
+      "body": "Find: mail room and your mailbox key. Trash/recycling schedule and locations. Laundry room hours (and what machines need — an app, quarters, a card). Package lockers. Parking rules and your assigned spot. Emergency maintenance number."
+    }
+  ],
+  "checklist": [
+    "Film a video walkthrough before unpacking",
+    "Submit move-in condition form in writing",
+    "Test all outlets, appliances, and plumbing",
+    "Set up electricity, gas, and internet",
+    "Submit USPS mail forwarding",
+    "Update address with bank and employer"
+  ],
+  "relatedSlugs": ["read-a-lease", "get-renters-insurance", "know-your-tenant-rights"]
+}

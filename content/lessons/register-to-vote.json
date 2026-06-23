@@ -1,0 +1,39 @@
+{
+  "slug": "register-to-vote",
+  "title": "How do I register to vote?",
+  "category": "Life Admin",
+  "durationMin": 3,
+  "difficulty": "beginner",
+  "emoji": "🗳️",
+  "summary": "Registering to vote takes 5 minutes online — here's what to do and how to stay registered when you move.",
+  "steps": [
+    {
+      "title": "Check if you're already registered",
+      "body": "Go to vote.org or your state's Secretary of State website and search 'voter registration lookup.' Enter your name and address. If you've moved since your last registration, you'll need to re-register at your new address."
+    },
+    {
+      "title": "Register online (fastest)",
+      "body": "Go to vote.gov — it redirects you to your state's official registration portal. You'll need: name, address, date of birth, and driver's license or last 4 of SSN. Most states have online registration. Deadlines vary by state — some allow same-day registration."
+    },
+    {
+      "title": "Know your state's deadlines",
+      "body": "Registration deadlines vary: most states close registration 15–30 days before an election. Some states (Minnesota, Wisconsin, etc.) allow same-day registration at the polls. Check vote.org/voter-registration-deadline for your state's exact deadline."
+    },
+    {
+      "title": "Update your registration when you move",
+      "body": "In most states, moving within the state requires a registration update. Moving to a new state requires new registration entirely. You can usually update online at your new state's portal. Voter registration is tied to your address, not your ID state."
+    },
+    {
+      "title": "Know your voting options",
+      "body": "Vote in person on Election Day. Early in-person voting: available weeks before Election Day in most states. Mail-in/absentee ballot: request one if you can't make it in person — request well ahead of time. Check all deadlines at vote.gov."
+    }
+  ],
+  "checklist": [
+    "Check your registration status at vote.gov",
+    "Register or update your address if needed",
+    "Know your state's registration deadline",
+    "Request a mail-in ballot if you'll be away",
+    "Save your polling place address"
+  ],
+  "relatedSlugs": ["get-car-insurance", "do-laundry-correctly", "grocery-budget"]
+}

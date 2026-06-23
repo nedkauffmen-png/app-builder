@@ -1,0 +1,40 @@
+{
+  "slug": "request-time-off",
+  "title": "How do I ask for time off without it being weird?",
+  "category": "Work",
+  "durationMin": 3,
+  "difficulty": "beginner",
+  "emoji": "🌴",
+  "summary": "Asking for time off is normal and expected — you just need to know the unspoken rules of how to do it right.",
+  "steps": [
+    {
+      "title": "Check your company's policy first",
+      "body": "Look in your employee handbook or HR portal: How much PTO do you have? How far in advance do requests need to be submitted? Is there a blackout period (like year-end)? Does PTO roll over or expire? Understanding the system prevents awkward conversations."
+    },
+    {
+      "title": "Give plenty of advance notice",
+      "body": "For vacations: 2–4 weeks minimum is respectful, longer for week-long trips. For sick days: notify your manager before your shift starts, even if just a text. For mental health days or personal days: you don't have to explain what's 'personal' — just call it a personal day."
+    },
+    {
+      "title": "How to make the request",
+      "body": "Most companies use a system (Workday, BambooHR, etc.) — submit there AND tell your manager. In your message: state the dates, briefly mention you'll ensure coverage or hand off anything urgent. You do NOT need to explain your personal plans.",
+      "script": "Hi [Manager], I'd like to request [dates] off for a personal trip. I've already submitted the request in [HR system]. I'll make sure [ongoing project] is in good shape before I leave and will hand off anything urgent. Let me know if this works!"
+    },
+    {
+      "title": "The coverage conversation",
+      "body": "Proactively address any concerns about your absence: Who will cover your responsibilities? What will you finish before you leave? What can wait until you return? This shows you're a team player and usually removes any hesitation."
+    },
+    {
+      "title": "If a request is denied",
+      "body": "Ask why — sometimes there's a specific reason that can be worked around. Ask if different dates would work. If your PTO requests are routinely denied without good reason, that's a meaningful data point about your workplace."
+    }
+  ],
+  "checklist": [
+    "Check your PTO balance and company policy",
+    "Submit via HR system AND tell your manager",
+    "Give 2-4 weeks notice for vacation",
+    "Briefly mention how coverage will be handled",
+    "Save your confirmation email"
+  ],
+  "relatedSlugs": ["negotiate-your-salary", "navigate-your-w4", "start-a-401k"]
+}

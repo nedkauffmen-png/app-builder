@@ -1,0 +1,40 @@
+{
+  "slug": "start-a-401k",
+  "title": "What is a 401(k) and how do I start one?",
+  "category": "Work",
+  "durationMin": 4,
+  "difficulty": "beginner",
+  "emoji": "🥚",
+  "summary": "A 401(k) is free money from your employer — if you're not contributing, you're leaving part of your salary on the table.",
+  "steps": [
+    {
+      "title": "What a 401(k) actually is",
+      "body": "It's a retirement savings account offered by employers where contributions come out of your paycheck before taxes. The money grows tax-deferred (you pay taxes when you withdraw in retirement). The limit in 2024 is $23,000/year."
+    },
+    {
+      "title": "The employer match — free money",
+      "body": "Many employers match your contributions up to a percentage. Example: '4% match' means if you contribute 4% of your salary, they add another 4% — doubling your contribution. Not contributing enough to get the full match is like refusing part of your salary."
+    },
+    {
+      "title": "How to enroll",
+      "body": "Log into your employer's HR portal (usually ADP, Fidelity, Vanguard, or Empower). Find the 401(k) enrollment section. Choose your contribution percentage. Pick your investments (see next step). Enrollment changes typically take effect the next pay period."
+    },
+    {
+      "title": "What to invest in",
+      "body": "For beginners: pick a Target Date Fund matching your expected retirement year (e.g., 'Target Date 2055 Fund' if you're 25). It automatically rebalances as you age. If none is available, an S&P 500 index fund is the next best simple choice. Avoid actively managed funds with high expense ratios (over 0.5%)."
+    },
+    {
+      "title": "How much to contribute",
+      "body": "Minimum: whatever gets you the full employer match (usually 3–6%). Ideal: 15% of gross income total (including match) for a comfortable retirement. Can't afford 15%? Start at the match percentage and increase 1% each year until you get there."
+    }
+  ],
+  "checklist": [
+    "Log into your HR portal and find 401(k) enrollment",
+    "Contribute at least enough to get the full employer match",
+    "Select a Target Date Fund for your retirement year",
+    "Set a calendar reminder to increase contribution by 1% next year",
+    "Check the expense ratios on your fund choices"
+  ],
+  "disclaimer": "This is general education, not personalized investment advice. Consider consulting a fiduciary financial advisor for your specific situation.",
+  "relatedSlugs": ["understand-your-paycheck", "build-an-emergency-fund", "negotiate-your-salary"]
+}

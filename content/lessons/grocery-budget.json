@@ -1,0 +1,43 @@
+{
+  "slug": "grocery-budget",
+  "title": "How do I actually spend less at the grocery store?",
+  "category": "Life Admin",
+  "durationMin": 3,
+  "difficulty": "beginner",
+  "emoji": "🛒",
+  "summary": "Most people overspend on groceries by 30–40% — a few simple habits can cut your bill without eating sad food.",
+  "steps": [
+    {
+      "title": "Know your number",
+      "body": "A realistic solo grocery budget: $200–350/month for most cities. Couples: $350–500. This is for cooking most meals at home. If you're spending significantly more, it's usually from: buying without a plan, shopping hungry, or heavy prepared/convenience food."
+    },
+    {
+      "title": "Shop with a list, always",
+      "body": "Plan 4–5 meals for the week before you go. Build your list from those meals, checking what you already have. Adding a few flexible 'pantry staples' is fine. The list is your defense against impulse purchases. Shopping without a list reliably costs 20–40% more."
+    },
+    {
+      "title": "The protein strategy",
+      "body": "Protein is usually your biggest cost. Rotation: chicken thighs (cheapest per gram of protein), canned tuna/salmon, eggs, dried beans, tofu (if that's your thing), ground turkey. Buy in bulk and freeze. Beef and pre-marinated meats are usually 3x the price per serving."
+    },
+    {
+      "title": "Buy store brand for everything",
+      "body": "Store brands (Great Value, Kirkland, 365, Simple Truth) are manufactured by the same companies as name brands at quality that's nearly identical for most products. You can save 20–40% on every staple item. The exceptions where brand matters are few (hot sauce, some coffee, whatever you care about)."
+    },
+    {
+      "title": "The perimeter + middle aisles rule",
+      "body": "Shop the perimeter first: produce, meat, dairy, eggs — whole, unprocessed food. Then add from the middle aisles: grains, canned goods, frozen vegetables, pantry staples. Avoid the middle aisles' processed snacks and convenience items where the margin is highest."
+    },
+    {
+      "title": "Reduce food waste",
+      "body": "The average American wastes 30–40% of food they buy. Strategies: first in, first out (use older stuff before new). Check the fridge before shopping. Freeze before it spoils. One 'use it up' meal per week from whatever's left. Reducing waste is often more impactful than switching brands."
+    }
+  ],
+  "checklist": [
+    "Plan this week's meals before shopping",
+    "Make a list and stick to it",
+    "Try store brand for 3 items you currently buy name brand",
+    "Check what proteins are on sale",
+    "Freeze anything that might go bad before you use it"
+  ],
+  "relatedSlugs": ["build-a-budget", "meal-prep-basics", "build-an-emergency-fund"]
+}

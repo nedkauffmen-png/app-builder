@@ -1,0 +1,39 @@
+{
+  "slug": "open-a-bank-account",
+  "title": "How do I open a bank account?",
+  "category": "Money",
+  "durationMin": 3,
+  "difficulty": "beginner",
+  "emoji": "🏦",
+  "summary": "Opening a bank account takes 10 minutes online — here's what to look for and what to avoid.",
+  "steps": [
+    {
+      "title": "Checking vs. savings account",
+      "body": "Checking account: for daily spending — pays bills, receives direct deposit, debit card linked. Savings account: for storing money you don't touch regularly. You need both eventually; start with checking."
+    },
+    {
+      "title": "What to look for",
+      "body": "No monthly fees (or easy to waive with direct deposit). No minimum balance requirements. A good mobile app. FDIC insured (protects up to $250k if the bank fails). Free ATM network or ATM fee reimbursement."
+    },
+    {
+      "title": "Best options for most people",
+      "body": "Online banks: Ally, SoFi, Chime — no fees, great apps, high savings rates. Traditional banks: Chase, Wells Fargo, Bank of America — physical branches if you need cash. Credit unions: member-owned, often better rates and fees than big banks, requires joining."
+    },
+    {
+      "title": "What you'll need to open one",
+      "body": "Government ID (driver's license, passport, or state ID). Social Security Number. Initial deposit (some accounts have no minimum). Email address and phone number. If you have a ChexSystems issue (past overdrafts), look for 'second chance' accounts."
+    },
+    {
+      "title": "Setting it up right",
+      "body": "Set up direct deposit — your employer needs routing + account number from your new bank. Download the app. Turn on spending alerts. Write down routing/account numbers somewhere safe."
+    }
+  ],
+  "checklist": [
+    "Pick a bank (recommend Ally or SoFi for no fees)",
+    "Apply online with ID and SSN",
+    "Fund with initial deposit",
+    "Set up direct deposit with your employer",
+    "Download the mobile app and enable alerts"
+  ],
+  "relatedSlugs": ["build-an-emergency-fund", "build-a-budget", "understand-credit-scores"]
+}

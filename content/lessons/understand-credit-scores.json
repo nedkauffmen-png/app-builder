@@ -1,0 +1,44 @@
+{
+  "slug": "understand-credit-scores",
+  "title": "What even is a credit score and why does it matter?",
+  "category": "Money",
+  "durationMin": 4,
+  "difficulty": "beginner",
+  "emoji": "📈",
+  "summary": "Your credit score is a 3-digit number that affects your rent, loans, and sometimes jobs — here's how to build it fast.",
+  "steps": [
+    {
+      "title": "What the score means",
+      "body": "Credit scores range from 300–850. Poor: 300–579. Fair: 580–669. Good: 670–739. Very Good: 740–799. Exceptional: 800+. Lenders use it to decide whether to lend you money and at what interest rate. A 50-point difference can mean thousands of dollars on a car loan."
+    },
+    {
+      "title": "What makes up your score",
+      "body": "Payment history (35%): Do you pay on time? Credit utilization (30%): How much of your available credit are you using? Length of history (15%): How old are your accounts? New credit (10%): Recent hard inquiries. Credit mix (10%): Types of accounts."
+    },
+    {
+      "title": "How to check your score for free",
+      "body": "AnnualCreditReport.com gives you one free report from each bureau (Equifax, Experian, TransUnion) per year. Credit Karma and many bank apps show your score for free on demand. Don't pay for your score."
+    },
+    {
+      "title": "The fastest ways to build credit",
+      "body": "Become an authorized user on a parent's or trusted person's old card (their history boosts yours). Get a secured credit card (put down $200–500, use it like a debit card, pay in full monthly). Pay every bill on time — even one late payment can drop your score 50–100 points."
+    },
+    {
+      "title": "Keep utilization under 30%",
+      "body": "If your card limit is $1,000, don't carry more than $300 in charges at a time. Utilization resets each billing cycle. A quick way to improve your score fast: pay down balances before your statement closes."
+    },
+    {
+      "title": "What hurts your score",
+      "body": "Missing payments (worst). Maxing out credit cards. Closing old accounts (shortens history). Applying for too many cards at once. A collections account (even a medical bill) can sit on your report for 7 years."
+    }
+  ],
+  "checklist": [
+    "Check your score on Credit Karma or your bank app",
+    "Pull your free report at AnnualCreditReport.com",
+    "Make sure you have at least one credit card and pay it in full monthly",
+    "Set up autopay for the minimum to never miss a payment",
+    "Dispute any errors you find on your report"
+  ],
+  "disclaimer": "Credit repair services that charge fees are usually unnecessary. You can do everything they do yourself for free.",
+  "relatedSlugs": ["build-a-budget", "open-a-bank-account", "build-an-emergency-fund"]
+}

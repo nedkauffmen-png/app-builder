@@ -1,0 +1,40 @@
+{
+  "slug": "navigate-the-pharmacy",
+  "title": "How do I use a pharmacy and save money on prescriptions?",
+  "category": "Health",
+  "durationMin": 3,
+  "difficulty": "beginner",
+  "emoji": "💉",
+  "summary": "Pharmacies are confusing and overpriced by default — here's how to pay less and get your prescriptions without drama.",
+  "steps": [
+    {
+      "title": "Generic vs. brand name",
+      "body": "Generic drugs have the same active ingredients as brand-name drugs and are FDA-approved as equivalent. They typically cost 80–90% less. Always ask your doctor 'is there a generic?' when you get a prescription. Pharmacists can also suggest generics — just ask."
+    },
+    {
+      "title": "Always check GoodRx first",
+      "body": "Before paying your insurance copay, check GoodRx.com or the GoodRx app for your medication and your zip code. GoodRx coupons are often cheaper than insurance for common generics. Example: generic metformin can be $4 with GoodRx, $30+ with insurance. You can't use both — pick the cheaper one."
+    },
+    {
+      "title": "90-day supplies save money",
+      "body": "For maintenance medications (things you take regularly), getting a 90-day supply instead of 30-day is almost always cheaper per dose. Ask your doctor to write a 90-day prescription. Many insurance plans and mail-order pharmacies offer this."
+    },
+    {
+      "title": "Picking up a prescription",
+      "body": "Bring: your insurance card (if using insurance) and photo ID. Tell them: your name, date of birth, the medication name, and who sent the prescription (your doctor's name or the pharmacy it was sent to). Prescriptions typically take 15–30 minutes to fill if you didn't send ahead."
+    },
+    {
+      "title": "Vaccines and health services at pharmacies",
+      "body": "Pharmacies offer: flu shots, COVID vaccines, travel vaccines, blood pressure checks, and some lab tests. Often faster and cheaper than a doctor's office. Many are covered by insurance with no copay. Ask the pharmacist — they're highly trained and can answer many medication questions for free."
+    }
+  ],
+  "checklist": [
+    "Ask your doctor for generics when prescribed",
+    "Download the GoodRx app",
+    "Compare GoodRx price vs. insurance copay",
+    "Ask about 90-day supplies for regular medications",
+    "Get your flu shot at the pharmacy this fall"
+  ],
+  "disclaimer": "Never stop taking prescribed medication without consulting your doctor. This is general information about cost-saving strategies, not medical advice.",
+  "relatedSlugs": ["navigate-health-insurance", "find-a-doctor", "use-your-hsa"]
+}

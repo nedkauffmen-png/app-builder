@@ -1,0 +1,44 @@
+{
+  "slug": "know-your-tenant-rights",
+  "title": "What are my rights as a renter?",
+  "category": "Housing",
+  "durationMin": 4,
+  "difficulty": "beginner",
+  "emoji": "⚖️",
+  "summary": "Landlords can't just do whatever they want — you have more legal protections than you probably know.",
+  "steps": [
+    {
+      "title": "The right to a habitable home",
+      "body": "Your landlord must maintain a safe and livable unit: working heat, hot water, no pest infestations, no mold, structural safety, functioning locks. This is called the 'implied warranty of habitability' and exists in virtually every state."
+    },
+    {
+      "title": "Right to privacy: notice before entry",
+      "body": "Landlords must give notice before entering your unit — usually 24–48 hours, depending on your state. Exceptions: genuine emergencies. If your landlord enters without notice repeatedly, that can be considered harassment and grounds for breaking your lease."
+    },
+    {
+      "title": "Security deposit protections",
+      "body": "Landlords can only keep your deposit for actual damage beyond normal wear and tear. Normal wear and tear (small nail holes, minor carpet wear) cannot be charged to you. They must return the deposit (with itemized deductions) within the legally required window — usually 14–30 days depending on state."
+    },
+    {
+      "title": "Protection from retaliation",
+      "body": "If you report a legitimate repair issue to the landlord or to a housing authority, your landlord cannot retaliate by raising your rent, filing eviction, or reducing services. Retaliation is illegal — document everything in writing."
+    },
+    {
+      "title": "Fair housing protections",
+      "body": "Landlords cannot discriminate based on race, color, national origin, religion, sex, disability, or familial status (federal law). Many states and cities add protections for source of income, sexual orientation, gender identity, and more. Emotional support animals are protected by the Fair Housing Act even in 'no pets' buildings."
+    },
+    {
+      "title": "How to protect yourself",
+      "body": "Put everything in writing — text or email every repair request. Keep copies. Know your state's landlord-tenant laws (search '[your state] landlord tenant law'). If you have a dispute, contact your local Tenant's Union, Legal Aid Society, or Housing Court. Many offer free help."
+    }
+  ],
+  "checklist": [
+    "Look up your state's landlord-tenant law",
+    "Send repair requests via email, not just verbally",
+    "Document all landlord communications",
+    "Know your security deposit return deadline",
+    "Look up your local tenant rights organization"
+  ],
+  "disclaimer": "Tenant rights vary significantly by state and city. This is general information — for your specific situation, contact a local tenant rights organization or legal aid.",
+  "relatedSlugs": ["read-a-lease", "get-renters-insurance", "move-in-checklist"]
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "navigate-health-insurance",
+  "title": "How does health insurance actually work?",
+  "category": "Health",
+  "durationMin": 5,
+  "difficulty": "beginner",
+  "emoji": "🩺",
+  "summary": "Health insurance has its own confusing vocabulary — once you understand 5 terms, the whole system makes sense.",
+  "steps": [
+    {
+      "title": "Premium: what you pay monthly",
+      "body": "The premium is the monthly fee to have insurance, whether you use it or not. Employer plans deduct this from your paycheck pre-tax. Marketplace plans you pay directly. Lower premium plans often mean higher out-of-pocket costs when you use care."
+    },
+    {
+      "title": "Deductible: your threshold before insurance pays",
+      "body": "Your deductible is the amount you pay out-of-pocket before insurance starts covering most costs. Example: $1,500 deductible means you pay the first $1,500 of covered medical care each year. Preventive care (annual physicals, vaccines) is often covered before the deductible."
+    },
+    {
+      "title": "Copay and coinsurance: your share after the deductible",
+      "body": "Copay: a flat fee per visit (e.g., $30 for a doctor visit). Coinsurance: a percentage you pay after hitting your deductible (e.g., 20% coinsurance means you pay 20%, insurance pays 80%). Both apply depending on your plan and the type of service."
+    },
+    {
+      "title": "Out-of-pocket maximum: your ceiling",
+      "body": "This is the most you'll pay in a year. After hitting this number, insurance pays 100% for covered services. Example: $5,000 out-of-pocket max means even if you have major surgery, you'll never owe more than $5,000 that year (for in-network covered services)."
+    },
+    {
+      "title": "In-network vs. out-of-network",
+      "body": "Doctors and hospitals either have a contract with your insurer (in-network) or don't (out-of-network). In-network care costs far less. Always check if a provider is in-network before scheduling — search your insurer's website or call them. ER doctors can be out-of-network even at in-network hospitals."
+    },
+    {
+      "title": "How to get coverage",
+      "body": "Through your employer: enroll during open enrollment (usually 1–2 months at the end of the year) or within 30 days of starting. Through the Marketplace: healthcare.gov if you don't have employer coverage. Medicaid: free/low-cost if your income qualifies. On your parents' plan: you can stay until age 26."
+    }
+  ],
+  "checklist": [
+    "Know your monthly premium amount",
+    "Know your annual deductible",
+    "Know your out-of-pocket maximum",
+    "Find your insurer's in-network provider search tool",
+    "Find your primary care doctor (PCP)"
+  ],
+  "disclaimer": "Insurance coverage details vary significantly by plan. Always verify coverage with your insurer before receiving care.",
+  "relatedSlugs": ["find-a-doctor", "er-vs-urgent-care", "use-your-hsa"]
+}

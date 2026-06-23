@@ -1,0 +1,54 @@
+{
+  "slug": "read-a-lease",
+  "title": "How do I read a lease before signing?",
+  "category": "Housing",
+  "durationMin": 5,
+  "difficulty": "beginner",
+  "emoji": "📋",
+  "summary": "A lease is a legal contract — knowing these 8 clauses can save you hundreds of dollars and major headaches.",
+  "steps": [
+    {
+      "title": "Check the basics first",
+      "body": "Verify the rent amount, lease start and end dates, your name (spelled correctly), and the exact address. Sounds obvious but errors here cause real problems."
+    },
+    {
+      "title": "Security deposit terms",
+      "body": "How much? (Usually 1–2 months rent.) What does it cover? (Normal wear and tear should NOT be deductible.) How long does the landlord have to return it? (Usually 14–30 days after move-out, depending on state.) What's the process for disputes?"
+    },
+    {
+      "title": "What happens when you break the lease",
+      "body": "Life happens. Check: Can you sublease or find a replacement tenant? Is there an early termination fee? Is there a buyout option? Most leases say you're liable for rent until a new tenant is found — negotiate a buyout clause upfront if you think you might need it."
+    },
+    {
+      "title": "Maintenance and repairs",
+      "body": "Who is responsible for what? Typically: landlord handles structural, HVAC, plumbing, and appliances. Tenant handles minor things like lightbulbs. Critically: what's the process for requesting repairs? Is there a response time guarantee? Get the maintenance number in writing."
+    },
+    {
+      "title": "Guest and roommate policies",
+      "body": "How long can guests stay? (Typically 7–14 days consecutive.) Can you add roommates? What's the process? In many cities, the landlord can't unreasonably deny an additional tenant. Know your rights."
+    },
+    {
+      "title": "Pet policy and smoking",
+      "body": "Even if the landlord verbally said pets are fine, it's only enforceable if it's in the lease or a signed addendum. Verbal agreements don't hold up. Same with any modifications (painting, shelves, etc.) — get it in writing."
+    },
+    {
+      "title": "Rent increase and renewal",
+      "body": "Does the landlord need to give notice before increasing rent? (Usually 30–60 days.) What happens at end of lease — auto-renews month-to-month? Becomes month-to-month at a higher rate? What notice do you need to give to move out?"
+    },
+    {
+      "title": "Red flags to negotiate or walk away",
+      "body": "Lease requires you pay for repairs up to a high dollar amount. Landlord can enter without notice. No security deposit return timeline. Automatic rent increases with no cap. An unreasonable 'no pets ever, no exceptions' policy for emotional support animals (which are protected by law)."
+    }
+  ],
+  "checklist": [
+    "Verify names, address, rent, and dates",
+    "Read the security deposit return terms",
+    "Find the early termination clause",
+    "Confirm maintenance request process",
+    "Check the pet/smoking policy if relevant",
+    "Note rent increase notice requirements",
+    "Request any verbal promises in writing"
+  ],
+  "disclaimer": "Lease laws vary significantly by state and city. If anything seems unusual, consult a tenant rights organization or legal aid in your area — many offer free consultations.",
+  "relatedSlugs": ["get-renters-insurance", "know-your-tenant-rights", "move-in-checklist"]
+}

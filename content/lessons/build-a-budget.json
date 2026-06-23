@@ -1,0 +1,43 @@
+{
+  "slug": "build-a-budget",
+  "title": "How do I actually stick to a budget?",
+  "category": "Money",
+  "durationMin": 4,
+  "difficulty": "beginner",
+  "emoji": "📊",
+  "summary": "The 50/30/20 rule is the simplest framework that actually works — here's how to set it up in 20 minutes.",
+  "steps": [
+    {
+      "title": "Know your take-home pay",
+      "body": "Start with your monthly net pay (after taxes). If you're paid bi-weekly, multiply one paycheck by 26, then divide by 12. This is your monthly budget ceiling."
+    },
+    {
+      "title": "Apply the 50/30/20 rule",
+      "body": "50% needs: rent, groceries, utilities, insurance, minimum debt payments. 30% wants: dining out, subscriptions, shopping, hobbies. 20% savings/debt: emergency fund, retirement, extra debt payoff. Adjust percentages based on your city's cost of living."
+    },
+    {
+      "title": "List every fixed expense",
+      "body": "These hit every month like clockwork: rent, car payment, insurance, subscriptions, loan minimums. Add them up — if this alone exceeds 50% of income, your rent is too high or income is too low. That's important data."
+    },
+    {
+      "title": "Track variable spending for two weeks",
+      "body": "Use your bank's spending categories or a free app like Copilot, Monarch, or even a Notes app. You can't optimize what you don't measure. Most people are shocked by their food delivery spend."
+    },
+    {
+      "title": "Automate the savings part first",
+      "body": "Set up an automatic transfer on payday to a separate savings account. Pay yourself first before discretionary spending. Even $50/month builds a habit and emergency fund."
+    },
+    {
+      "title": "Review monthly, not daily",
+      "body": "Checking your budget too often is exhausting. Do a 15-minute monthly review: Did you stay in the numbers? What blew up? Adjust next month's budget based on what you learned, not guilt."
+    }
+  ],
+  "checklist": [
+    "Calculate your monthly take-home pay",
+    "List all fixed monthly expenses",
+    "Set a food/dining budget you'd actually enjoy",
+    "Open a separate savings account",
+    "Set up automatic transfer on payday"
+  ],
+  "relatedSlugs": ["build-an-emergency-fund", "understand-your-paycheck", "understand-credit-scores"]
+}

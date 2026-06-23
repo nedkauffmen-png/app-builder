@@ -1,0 +1,40 @@
+{
+  "slug": "navigate-your-w4",
+  "title": "How do I fill out a W-4 form?",
+  "category": "Work",
+  "durationMin": 3,
+  "difficulty": "beginner",
+  "emoji": "📝",
+  "summary": "The W-4 tells your employer how much tax to withhold — filling it out wrong means a big bill or giving the IRS a free loan.",
+  "steps": [
+    {
+      "title": "What the W-4 does",
+      "body": "The W-4 tells your employer how much federal income tax to withhold from each paycheck. Too much withheld → big tax refund (you overpaid throughout the year). Too little withheld → you owe money at tax time and might face a penalty. Goal: get close to breaking even."
+    },
+    {
+      "title": "Step 1: Personal info",
+      "body": "Enter your name, address, SSN, and filing status. If you're single with one job, just select 'Single' or 'Married filing separately.' If you're married or have multiple jobs, it gets more complex — see the next steps."
+    },
+    {
+      "title": "Step 2: Multiple jobs or spouse works",
+      "body": "If you have more than one job at the same time, or you're married and your spouse also works, check the box in Step 2. This triggers additional withholding so you don't underpay. Or use the IRS Tax Withholding Estimator at irs.gov for the most accurate result."
+    },
+    {
+      "title": "Steps 3 and 4: Deductions and credits",
+      "body": "Step 3: Claim dependents (children, other qualifying people you support — reduces withholding). Step 4a: Other income not subject to withholding (freelance, dividends). Step 4b: Extra deductions (if you itemize more than the standard deduction). Step 4c: Extra withholding per paycheck if you want to be safe."
+    },
+    {
+      "title": "Simple scenario: one job, no dependents",
+      "body": "Fill out Step 1 (name, SSN, 'Single'). Skip Steps 2, 3, and 4. Sign and date. You're done. The default withholding for a single person with one job will usually be pretty close to accurate."
+    }
+  ],
+  "checklist": [
+    "Have your Social Security Number ready",
+    "Know how many jobs you (and your spouse) have",
+    "Submit W-4 to HR on your first day",
+    "Update W-4 after major life changes (marriage, new job, baby)",
+    "Use the IRS Withholding Estimator for complex situations"
+  ],
+  "disclaimer": "The IRS Withholding Estimator at irs.gov is the most accurate tool for complex W-4 situations. This is educational content, not tax advice.",
+  "relatedSlugs": ["understand-your-paycheck", "file-your-taxes", "negotiate-your-salary"]
+}
