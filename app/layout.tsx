@@ -1,5 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
+import { Suspense } from "react";
+import { AttributionHandler } from "@/components/AttributionHandler";
+import { HeaderProfile } from "@/components/HeaderProfile";
 import "./globals.css";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://adulting.example.com";
@@ -62,25 +65,18 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </Link>
             <nav className="flex items-center gap-1 text-sm text-zinc-300">
               <Link
-                href="/category/money"
+                href="/friends"
                 className="rounded-full px-3 py-1.5 hover:bg-white/5"
               >
-                Money
+                Friends
               </Link>
-              <Link
-                href="/category/housing"
-                className="rounded-full px-3 py-1.5 hover:bg-white/5"
-              >
-                Housing
-              </Link>
-              <Link
-                href="/category/health"
-                className="rounded-full px-3 py-1.5 hover:bg-white/5"
-              >
-                Health
-              </Link>
+              <HeaderProfile />
             </nav>
           </header>
+
+          <Suspense fallback={null}>
+            <AttributionHandler />
+          </Suspense>
 
           <main className="flex-1">{children}</main>
 

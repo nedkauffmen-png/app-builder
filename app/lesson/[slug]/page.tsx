@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ChevronLeft } from "lucide-react";
+import { BookmarkButton } from "@/components/BookmarkButton";
 import { CategoryPill } from "@/components/CategoryPill";
 import { LessonCard } from "@/components/LessonCard";
-import { ShareButton } from "@/components/ShareButton";
+import { SendToFriend } from "@/components/SendToFriend";
 import { StepScroller } from "@/components/StepScroller";
 import {
   getAllLessons,
@@ -80,7 +81,7 @@ export default async function LessonPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <div className="flex items-center justify-between gap-3 border-b border-white/5 px-4 py-2">
+      <div className="flex items-center justify-between gap-2 border-b border-white/5 px-4 py-2">
         <Link
           href="/"
           className="inline-flex items-center gap-1 text-sm text-zinc-300 hover:text-white"
@@ -88,10 +89,17 @@ export default async function LessonPage({
           <ChevronLeft className="h-4 w-4" /> Home
         </Link>
         <CategoryPill slug={lesson.category} />
-        <ShareButton title={lesson.title} text={lesson.summary} />
+        <div className="flex items-center gap-2">
+          <BookmarkButton slug={lesson.slug} />
+          <SendToFriend
+            slug={lesson.slug}
+            title={lesson.title}
+            summary={lesson.summary}
+          />
+        </div>
       </div>
 
-      <StepScroller lesson={lesson} />
+      <StepScroller lesson={lesson} slug={lesson.slug} />
 
       {related.length > 0 && (
         <section className="border-t border-white/5 px-4 py-8">
