@@ -1,0 +1,45 @@
+{
+  "slug": "read-a-lease",
+  "title": "How do I read a lease?",
+  "category": "housing",
+  "durationMin": 4,
+  "difficulty": "beginner",
+  "summary": "A lease is a contract — and it's almost always written to protect the landlord. Here's how to actually read it before you sign.",
+  "tags": ["lease", "renting", "first apartment"],
+  "steps": [
+    {
+      "title": "Read it before move-in day",
+      "body": "Ask for the lease **at least 48 hours** before you're supposed to sign. If they say no, that's a flag. You're allowed to take it home, read it, and ask questions — even at the leasing office."
+    },
+    {
+      "title": "Find the money stuff first",
+      "body": "Skim for these four numbers:\n\n- **Monthly rent** and when it's due\n- **Security deposit** (and the conditions to get it back)\n- **Late fees** (how much, how soon)\n- **Move-in fees** that aren't rent (admin, pet, parking)\n\nAdd them up. That's your *real* first month."
+    },
+    {
+      "title": "Check the lease length and how to leave",
+      "body": "Look for:\n\n- Start and end dates\n- What happens if you break the lease early (often 1–2 months rent)\n- Whether it **auto-renews** if you don't give notice\n- How many days' notice you must give before moving out (often 60)"
+    },
+    {
+      "title": "Look for the gotcha clauses",
+      "body": "These show up over and over:\n\n- **Joint and several liability** — if your roommate doesn't pay, you owe their share\n- **Quiet enjoyment / guest limits** — how long guests can stay\n- **Maintenance responsibility** — who fixes what\n- **Right of entry** — how much notice the landlord must give before coming in (usually 24 hours)"
+    },
+    {
+      "title": "Ask for changes — in writing",
+      "body": "Yes, you can negotiate. Common, reasonable asks:\n\n- Remove an automatic renewal\n- Cap the late fee\n- Add a clause that you can sublet with approval\n\nIf the landlord agrees verbally, **get it in writing on the lease itself or in an addendum.** A text message is not a lease change."
+    },
+    {
+      "title": "Document the place before you move in",
+      "body": "On day one, walk the unit with your phone and take photos and video of every wall, appliance, and existing damage. Email them to yourself and to the landlord the same day. This is how you get your deposit back."
+    }
+  ],
+  "checklist": [
+    "I know the monthly rent and total move-in cost",
+    "I know the lease length and how to give notice to leave",
+    "I checked for auto-renewal",
+    "I understand the security deposit conditions",
+    "I have move-in photos, timestamped and sent to the landlord"
+  ],
+  "disclaimer": "This is educational, not legal advice. Tenant rights vary by state and city — for a dispute, contact your local tenants' rights organization or a lawyer.",
+  "relatedSlugs": ["negotiate-rent"],
+  "updatedAt": "2025-01-15"
+}
