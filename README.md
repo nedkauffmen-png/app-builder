@@ -14,6 +14,21 @@ This repo is the **MVP**: Next.js (App Router) + TypeScript + Tailwind v4 + JSON
 - **Icons**: `lucide-react`
 - **Hosting**: Vercel (`next build` produces a fully static site)
 - **SEO**: per-lesson metadata, JSON-LD `HowTo` structured data, sitemap, robots, dynamic OG image
+- **Friends**: profile + friends list + bookmarks + completion are 100% client-side (localStorage). Designed so the eventual Supabase swap is one file at a time.
+
+## Friend features (no backend required)
+
+This MVP includes a complete friend-connection layer that works without a server:
+
+- **Profile** — pick a display name and emoji avatar at `/me`. Stored on-device.
+- **Friends** — add, remove, and manage friends at `/friends`. Each friend is a name + avatar saved locally.
+- **Send to a friend** — every lesson has a “Send to a friend” button. It produces a shareable URL like `/lesson/read-a-lease?from=<token>` where the token encodes the sender's name and avatar.
+- **Attribution banner** — when anyone opens a `?from=…` link, they see a "**Sam** sent you this" banner across the top of the app, and the lesson is recorded in their *From your friends* feed at `/me`.
+- **Invite link** — on `/friends` you get a personal invite URL: `/?invite=<token>`. New users get prompted to set up a profile, then the inviter is auto-added as their first friend.
+- **Save / bookmark** — bookmark any lesson; review at `/me`.
+- **Completion tracking** — swiping to the last (outro) card of a lesson auto-marks it complete.
+
+Everything is wired through three small hooks (`useProfile`, `useFriends`, `useBookmarks`/`useCompleted`/`useReceived`) backed by a single `useLocalState` primitive in `lib/storage.ts` that syncs across tabs. Swapping any of these to Supabase later is a localized change — the components just consume the hooks.
 
 ## Quickstart
 
@@ -37,28 +52,44 @@ npm run lessons:validate   # validate every JSON lesson against the schema
 
 ```
 app/
-  layout.tsx                 # site shell, header, footer, metadata
-  page.tsx                   # home: categories + featured + grid
-  sitemap.ts                 # auto-generated sitemap.xml
-  robots.ts                  # robots.txt
-  opengraph-image.tsx        # default OG card (1200×630)
+  layout.tsx                       # shell, header, AttributionHandler
+  page.tsx                         # home: categories + featured + grid
+  sitemap.ts                       # auto-generated sitemap.xml
+  robots.ts                        # robots.txt
+  opengraph-image.tsx              # default OG card (1200×630)
   not-found.tsx
-  lesson/[slug]/page.tsx     # lesson detail w/ StepScroller
-  category/[slug]/page.tsx   # category index
+  lesson/[slug]/page.tsx           # lesson detail w/ StepScroller, Bookmark, SendToFriend
+  category/[slug]/page.tsx         # category index
+  me/page.tsx                      # /me — profile, library (saved/done/from friends)
+  me/MePageClient.tsx
+  friends/page.tsx                 # /friends — manage friends + invite link
+  friends/FriendsPageClient.tsx
 components/
-  LessonCard.tsx             # grid card (default | featured | compact)
-  StepScroller.tsx           # vertical snap-scroll card UI ("the TikTok bit")
+  LessonCard.tsx                   # grid card (default | featured | compact)
+  StepScroller.tsx                 # vertical snap-scroll card UI ("the TikTok bit")
   CategoryPill.tsx
-  ShareButton.tsx            # Web Share API w/ clipboard fallback
   Disclaimer.tsx
   Markdown.tsx
+  Avatar.tsx
+  Modal.tsx
+  ProfileSetup.tsx                 # reusable name + emoji-avatar picker
+  BookmarkButton.tsx
+  SendToFriend.tsx                 # modal with friends picker + copy/share
+  AttributionHandler.tsx           # handles ?from= and ?invite=
+  HeaderProfile.tsx
 lib/
-  lessons.ts                 # Zod schema + filesystem loader
+  lessons-shared.ts                # Zod schema, types, categories (client-safe)
+  lessons.ts                       # server-only filesystem loader
+  storage.ts                       # useLocalState — cross-tab localStorage hook
+  profile.ts                       # useProfile
+  friends.ts                       # useFriends
+  library.ts                       # useBookmarks, useCompleted, useReceived
+  share-links.ts                   # encode/decode attribution tokens
   cn.ts
 content/
-  lessons/*.json             # one lesson per file (see schema below)
+  lessons/*.json                   # one lesson per file (see schema below)
 scripts/
-  validate-lessons.ts        # runnable Zod validator (npm run lessons:validate)
+  validate-lessons.ts              # runnable Zod validator
 ```
 
 ## Adding a new lesson
@@ -120,8 +151,8 @@ Set `NEXT_PUBLIC_SITE_URL` in your environment so canonical URLs and the sitemap
 
 These are the obvious next steps when this MVP gets traction:
 
-- **Accounts & saves** — add [Supabase](https://supabase.com) (`auth` + a `bookmarks` table with RLS).
-- **Progress tracking** — store per-step completion in Supabase or `localStorage` first.
+- **Real accounts** — swap `useProfile`/`useFriends`/`useBookmarks` to [Supabase](https://supabase.com) with magic-link auth + RLS. The UI is already designed around hooks, so this is a per-file swap.
+- **Push / notifications** — when a friend opens a lesson you sent, ping you. Needs a backend.
 - **Search** — current grid is fine for ~30 lessons; swap to client-side fuzzy search or [Algolia](https://www.algolia.com) when the catalog grows.
 - **CMS** — move lessons from JSON in the repo to [Sanity](https://www.sanity.io) when non-engineers need to publish without a deploy.
 - **Analytics** — drop in [PostHog](https://posthog.com) to see which lessons get opened, completed, and shared.
