@@ -1,0 +1,40 @@
+{
+  "slug": "find-a-doctor",
+  "title": "How do I find a doctor and make an appointment?",
+  "category": "Health",
+  "durationMin": 3,
+  "difficulty": "beginner",
+  "emoji": "👨‍⚕️",
+  "summary": "Finding a primary care doctor feels overwhelming but takes about 20 minutes — and having one saves you from ER visits.",
+  "steps": [
+    {
+      "title": "Why you need a primary care doctor (PCP)",
+      "body": "A PCP is your home base for healthcare. They do annual physicals, manage chronic conditions, prescribe routine medications, and refer you to specialists. Not having one means paying urgent care prices for things that don't need it."
+    },
+    {
+      "title": "How to find an in-network doctor",
+      "body": "Log into your insurance company's website or app. Find the 'Find a Doctor' or 'Provider Search' tool. Filter by: Primary Care, your zip code, accepting new patients. Read reviews on Zocdoc, Yelp, or Google. Call to confirm they're taking new patients before booking."
+    },
+    {
+      "title": "Making your first appointment",
+      "body": "Call or book online through Zocdoc (many offices are listed there). When you call, say: 'I'm a new patient looking to establish care with a primary care doctor. I have [Insurance Name] insurance.' They'll ask for your member ID from your insurance card.",
+      "script": "Hi, I'm looking to establish care as a new patient. I have [insurance name] — are you accepting new patients? Great, I'd like to book an appointment for an annual physical / new patient visit."
+    },
+    {
+      "title": "What to bring to your first visit",
+      "body": "Insurance card (physical or in your insurer's app). Photo ID. List of any medications you take. List of any health conditions you have. Any recent lab results if you have them. Contact info for previous doctors if relevant. Arrive 15 minutes early for new patient paperwork."
+    },
+    {
+      "title": "What happens at a new patient visit",
+      "body": "Review your medical history. Basic physical exam. Discuss any concerns. Possibly order blood work. Establish a care relationship. Ask about getting set up on their patient portal (app/website to message the doctor and view results)."
+    }
+  ],
+  "checklist": [
+    "Log into your insurance and use provider search",
+    "Find 3 PCPs in-network accepting new patients",
+    "Call or book on Zocdoc",
+    "Take your insurance card and ID",
+    "Set up their patient portal after your visit"
+  ],
+  "relatedSlugs": ["navigate-health-insurance", "er-vs-urgent-care", "use-your-hsa"]
+}

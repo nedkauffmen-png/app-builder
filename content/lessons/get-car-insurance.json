@@ -1,0 +1,40 @@
+{
+  "slug": "get-car-insurance",
+  "title": "How do I get car insurance without overpaying?",
+  "category": "Life Admin",
+  "durationMin": 4,
+  "difficulty": "beginner",
+  "emoji": "🚗",
+  "summary": "Car insurance is legally required in almost every state — and shopping around literally takes 20 minutes and can save $500/year.",
+  "steps": [
+    {
+      "title": "Understand what you're required to have",
+      "body": "Every state requires at minimum: liability insurance — this pays for damage and injuries you cause to others. Minimum limits are set by state but are often dangerously low. If you have a car loan or lease, your lender also requires collision and comprehensive coverage."
+    },
+    {
+      "title": "Know the coverage types",
+      "body": "Liability: covers others' damage/injuries when you're at fault. Collision: covers your car in an accident (regardless of fault). Comprehensive: covers theft, weather, animals, fire. Uninsured motorist: covers you when the other driver has no insurance. Medical payments/PIP: covers your medical bills regardless of fault."
+    },
+    {
+      "title": "How much coverage do you actually need",
+      "body": "State minimum is often not enough. For liability, aim for at least 50/100/50 (50k per person, 100k per accident, 50k property damage) or higher if you have assets to protect. If your car is old and paid off, you might skip collision/comprehensive — weigh the premium vs. your car's value."
+    },
+    {
+      "title": "How to shop for quotes",
+      "body": "Compare at least 3 companies. Start with comparison tools: The Zebra, NerdWallet, or Insurify — enter once, get multiple quotes. Also check directly: Progressive, GEICO, State Farm, USAA (if military). Prices vary wildly for the same coverage. Switching is easy and you get a refund on unused days."
+    },
+    {
+      "title": "Ways to lower your premium",
+      "body": "Bundle with renters insurance (10–15% off). Good student discount (if you're a student). Defensive driving course. Higher deductible (you pay more if you claim, but lower monthly). Pay in full for the year (usually cheaper than monthly). Low mileage discount. Good credit score."
+    }
+  ],
+  "checklist": [
+    "Know your state's minimum liability requirements",
+    "Get quotes from at least 3 companies on The Zebra",
+    "Check if bundling with renters insurance saves money",
+    "Set your deductible based on what you could afford to pay",
+    "Put the insurance card in your car immediately"
+  ],
+  "disclaimer": "Minimum required coverage may not adequately protect you in a serious accident. Consider your assets and risk tolerance when choosing coverage limits.",
+  "relatedSlugs": ["get-renters-insurance", "build-an-emergency-fund", "build-a-budget"]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "use-your-hsa",
+  "title": "What is an HSA and why is it better than a savings account?",
+  "category": "Health",
+  "durationMin": 4,
+  "difficulty": "beginner",
+  "emoji": "💊",
+  "summary": "An HSA is a triple tax-advantaged account for medical expenses — it's free money hiding in your benefits package.",
+  "steps": [
+    {
+      "title": "What an HSA is",
+      "body": "A Health Savings Account (HSA) lets you save money specifically for medical expenses — and it gets three tax benefits: contributions are pre-tax, growth is tax-free, and withdrawals for medical expenses are tax-free. No other account does all three."
+    },
+    {
+      "title": "Who qualifies",
+      "body": "You must be enrolled in a High Deductible Health Plan (HDHP). Check your benefits — if your plan says 'HDHP' or has a high deductible ($1,600+ for single coverage in 2024), you're probably eligible. You cannot be enrolled in Medicare or be claimed as a dependent."
+    },
+    {
+      "title": "How much you can contribute",
+      "body": "2024 limits: $4,150 for individual coverage, $8,300 for family coverage, plus $1,000 extra if you're 55+. Employer may contribute to your HSA as part of benefits — free money, claim it. Contributions can come from you, your employer, or both."
+    },
+    {
+      "title": "What you can spend it on",
+      "body": "Doctor visits. Prescriptions. Dental and vision care. Glasses and contacts. Mental health treatment. Medical equipment. Many over-the-counter medications. Feminine hygiene products. NOT: health insurance premiums (generally), gym memberships, cosmetic procedures."
+    },
+    {
+      "title": "The stealth investment strategy",
+      "body": "After age 65, you can withdraw HSA funds for anything (like an IRA) — you'll just pay income tax. Before 65, withdrawals for non-medical expenses get taxed + a 20% penalty. So: invest your HSA in index funds, let it grow, pay medical bills from cash now, and save receipts. At retirement, you have a massive tax-free healthcare fund."
+    }
+  ],
+  "checklist": [
+    "Check if your health plan is an HDHP",
+    "Enroll in your HSA through HR or your insurer",
+    "Contribute at least enough to get any employer match",
+    "Set up the HSA account and find investment options",
+    "Download the HSA card or app for paying expenses"
+  ],
+  "disclaimer": "HSA rules have many nuances. Consult a tax professional for your specific situation, especially around investment strategies.",
+  "relatedSlugs": ["navigate-health-insurance", "find-a-doctor", "start-a-401k"]
+}

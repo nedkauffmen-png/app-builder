@@ -1,0 +1,44 @@
+{
+  "slug": "understand-your-paycheck",
+  "title": "Why is my paycheck less than my salary?",
+  "category": "Money",
+  "durationMin": 3,
+  "difficulty": "beginner",
+  "emoji": "💸",
+  "summary": "Your employer takes out taxes and benefits before the money hits your account — here's exactly what each line means.",
+  "steps": [
+    {
+      "title": "Gross pay vs. net pay",
+      "body": "Gross pay is what your offer letter said — your full salary or hourly rate × hours. Net pay (take-home pay) is what actually lands in your bank after deductions. The gap can easily be 25–35%."
+    },
+    {
+      "title": "Federal and state income tax",
+      "body": "These are estimated taxes withheld based on the W-4 form you filled out when you started. Federal tax is tiered (10–37%). State tax varies by state (some have none: TX, FL, WA). You reconcile the exact amount when you file your annual tax return."
+    },
+    {
+      "title": "FICA: Social Security and Medicare",
+      "body": "Social Security takes 6.2% of your wages (up to ~$160k/year). Medicare takes 1.45%. These fund your future benefits — they're non-negotiable deductions."
+    },
+    {
+      "title": "Pre-tax deductions (the good ones)",
+      "body": "Health insurance premiums, 401(k) contributions, and HSA contributions come out before taxes are calculated — so they actually lower your taxable income. A $200/month health plan costs you less than $200 in take-home pay."
+    },
+    {
+      "title": "Post-tax deductions",
+      "body": "Roth 401(k) contributions, some life insurance, and union dues come out after taxes. These don't reduce your taxable income but still reduce your take-home."
+    },
+    {
+      "title": "How to change your withholding",
+      "body": "If you always get a huge refund (or owe a lot), you can update your W-4 with HR. A big refund means you gave the IRS an interest-free loan. Owing a lot means you under-withheld and might face a penalty."
+    }
+  ],
+  "checklist": [
+    "Find your pay stub in your employer's HR portal",
+    "Identify your gross vs. net pay",
+    "Check your 401(k) contribution percentage",
+    "Verify health insurance deduction looks right",
+    "Review your W-4 if refund/bill seems off"
+  ],
+  "disclaimer": "Tax situations vary. If you have multiple jobs, investments, or dependents, consider adjusting your W-4 with help from a tax professional.",
+  "relatedSlugs": ["file-your-taxes", "start-a-401k", "build-a-budget"]
+}

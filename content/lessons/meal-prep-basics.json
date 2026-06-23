@@ -1,0 +1,39 @@
+{
+  "slug": "meal-prep-basics",
+  "title": "How do I meal prep without getting bored?",
+  "category": "Life Admin",
+  "durationMin": 3,
+  "difficulty": "beginner",
+  "emoji": "🍳",
+  "summary": "Meal prep doesn't have to mean eating the same sad chicken every day — here's how to batch cook without going insane.",
+  "steps": [
+    {
+      "title": "The ingredient prep (not meal prep) approach",
+      "body": "Instead of making 5 identical containers of the same meal, prep ingredients that work across multiple meals. Cook a big batch of grain (rice, quinoa), roast a sheet pan of vegetables, cook a protein two ways. Mix and match through the week."
+    },
+    {
+      "title": "The Sunday setup (takes 1.5 hours)",
+      "body": "Grain: 2 cups dry rice or quinoa in the rice cooker. Protein: roast a whole chicken or bake chicken thighs. Vegetables: two sheet pans at 425°F with olive oil and salt — one root veg, one fast-cooking veg. Snacks: portion nuts, chop fruit. This covers 4–5 weekday lunches and makes dinners 10 minutes."
+    },
+    {
+      "title": "Breakfast that requires zero thinking",
+      "body": "Overnight oats: oats + milk + chia seeds + whatever toppings, made in 5 minutes Sunday night, ready all week. Or: a dozen boiled eggs. Or: yogurt + granola portioned into jars. Removing breakfast decisions saves mental energy and money."
+    },
+    {
+      "title": "Storage that actually works",
+      "body": "Invest in: glass containers with lids (last longer than plastic, microwave-safe, don't stain). Deli quart containers (cheap, stackable). Mason jars for soups and overnight oats. Label with a piece of tape and a Sharpie — especially for frozen items."
+    },
+    {
+      "title": "How long things keep",
+      "body": "Cooked grains: 5 days fridge. Roasted vegetables: 4–5 days fridge. Cooked chicken: 3–4 days fridge, 3 months frozen. Cooked beans: 5 days fridge, 3 months frozen. Hard-boiled eggs: 1 week fridge. Overnight oats: 4 days fridge."
+    }
+  ],
+  "checklist": [
+    "Pick one grain, one protein, two vegetables for this week",
+    "Block 1.5 hours on Sunday",
+    "Get a few airtight glass containers",
+    "Make overnight oats for Mon-Wed",
+    "Check what's in the fridge before shopping"
+  ],
+  "relatedSlugs": ["grocery-budget", "build-a-budget", "do-laundry-correctly"]
+}

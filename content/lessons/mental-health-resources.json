@@ -1,0 +1,45 @@
+{
+  "slug": "mental-health-resources",
+  "title": "How do I actually find a therapist I can afford?",
+  "category": "Health",
+  "durationMin": 4,
+  "difficulty": "beginner",
+  "emoji": "🧠",
+  "summary": "Therapy is more accessible than it looks — here's how to find someone good without spending $200 a session.",
+  "steps": [
+    {
+      "title": "Start with your insurance",
+      "body": "Log into your insurance portal and search for in-network therapists or psychologists. In-network therapy typically costs $20–50 per session with insurance vs. $100–300 without. Call your insurer's member services to get a list of in-network mental health providers accepting new patients."
+    },
+    {
+      "title": "Check your EAP first",
+      "body": "Many employers offer an Employee Assistance Program (EAP) with free therapy sessions — usually 3–12 sessions per year at no cost. Check your HR benefits or ask your manager about EAP. This is often the fastest way to see someone."
+    },
+    {
+      "title": "Use directory tools",
+      "body": "Psychology Today (psychologytoday.com): massive directory, filter by insurance, issue, type. Therapy Den: focuses on inclusive providers. Open Path Collective: sliding scale $30–80/session. Zocdoc: shows real availability and insurance matching."
+    },
+    {
+      "title": "Try affordable options",
+      "body": "Online therapy: BetterHelp and Talkspace offer therapy via app, often cheaper and faster. Community mental health centers offer sliding-scale fees based on income. University training clinics offer therapy with supervised graduate students at very low cost. Crisis lines: 988 Suicide and Crisis Lifeline is free, 24/7."
+    },
+    {
+      "title": "What to say when you reach out",
+      "body": "Reaching out is the hardest part. Keep it simple — you don't owe anyone a detailed explanation upfront.",
+      "script": "Hi, I'm looking to start therapy. I have [insurance name] insurance. Are you taking new patients? My main concerns are [anxiety / depression / stress — whatever applies]. Do you have any availability?"
+    },
+    {
+      "title": "It's okay to try more than one",
+      "body": "Not every therapist is a good fit. If you see someone and it doesn't click after 3–4 sessions, it's 100% okay to try someone else. This is normal, not a failure. A good therapeutic relationship is the single biggest predictor of whether therapy helps."
+    }
+  ],
+  "checklist": [
+    "Check if your employer has an EAP",
+    "Search in-network therapists on your insurance portal",
+    "Try Psychology Today directory if you need more options",
+    "Look into Open Path if cost is the main barrier",
+    "Save the 988 crisis line in your phone"
+  ],
+  "disclaimer": "If you're in crisis or having thoughts of self-harm, please call or text 988 (Suicide and Crisis Lifeline) or go to your nearest ER.",
+  "relatedSlugs": ["navigate-health-insurance", "find-a-doctor", "er-vs-urgent-care"]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "negotiate-rent",
+  "title": "Can I actually negotiate my rent?",
+  "category": "Housing",
+  "durationMin": 3,
+  "difficulty": "beginner",
+  "emoji": "🤝",
+  "summary": "Yes, rent is often negotiable — especially at renewal. Most renters never ask and leave money on the table.",
+  "steps": [
+    {
+      "title": "When to negotiate",
+      "body": "New lease: before signing. Landlords prefer a reliable tenant over vacancy — especially if the unit has sat empty. Renewal: 60 days before your lease ends. Landlords want to avoid turnover costs (cleaning, repairs, listing fees, vacancy) which can exceed $2,000–5,000. Your leverage is highest here."
+    },
+    {
+      "title": "Research the market",
+      "body": "Look up comparable units in your building and neighborhood on Zillow, Apartments.com, and Craigslist. If similar units are listing for less than your rent, that's your opening. If the market is hotter than your current rent, you have less leverage — but you can still try."
+    },
+    {
+      "title": "How to make the ask",
+      "body": "Reference your track record and the market. Keep it friendly, not confrontational. Give them a specific ask.",
+      "script": "Hi [Landlord's name], I'm really happy here and would love to renew. I've been looking at comparable units in the area and seeing rents around [$X–Y]. Given my track record as a tenant, I was hoping we could renew at [$ask]. Is that something you'd consider?"
+    },
+    {
+      "title": "If they won't budge on price",
+      "body": "Ask for other concessions: free parking. A month's free rent. Early lease termination clause added. Landlord pays for a specific repair. Longer lease at same price. Permission to paint or make changes. These have real dollar value even if the rent number doesn't move."
+    },
+    {
+      "title": "Know your BATNA",
+      "body": "BATNA = Best Alternative To a Negotiated Agreement. If you have another apartment you could realistically move to, mention it lightly. 'I have a few other options I'm looking at' is enough. Don't bluff if you're not ready to move — but if you've done the research, say so."
+    }
+  ],
+  "checklist": [
+    "Research comparable units in your area",
+    "Start the conversation 60 days before lease end",
+    "Prepare your tenant track record (on-time payments, no issues)",
+    "Have a specific ask, not just 'can we go lower?'",
+    "Get any agreement in writing before signing the renewal"
+  ],
+  "disclaimer": "Rent control laws in some cities may limit how much rent can be raised — know your local laws before negotiating.",
+  "relatedSlugs": ["read-a-lease", "know-your-tenant-rights", "build-a-budget"]
+}

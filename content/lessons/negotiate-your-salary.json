@@ -1,0 +1,42 @@
+{
+  "slug": "negotiate-your-salary",
+  "title": "How do I negotiate my salary without being awkward?",
+  "category": "Work",
+  "durationMin": 4,
+  "difficulty": "beginner",
+  "emoji": "💼",
+  "summary": "Negotiating is expected — not doing it costs you tens of thousands of dollars over your career, and it's less awkward than you think.",
+  "steps": [
+    {
+      "title": "Know your number before the conversation",
+      "body": "Research salary ranges: LinkedIn Salary, Levels.fyi (tech), Glassdoor, Payscale, Bureau of Labor Statistics. Know the range for your role, level, and city. Aim for the top 25% of the range based on your experience. Never be the first to say a number if you can avoid it."
+    },
+    {
+      "title": "When they make an offer, don't respond immediately",
+      "body": "Say: 'Thank you so much — I'm really excited about this opportunity. Can I have a couple days to review?' This buys you time and shows you're thoughtful, not desperate. Use that time to decide on your counteroffer."
+    },
+    {
+      "title": "How to counter",
+      "body": "Ask for 10–20% above the offer. Most companies expect negotiation and have room built in. Frame it around your research and value, not your bills or life situation. You only need a couple sentences.",
+      "script": "I'm really excited about this offer and the team. Based on my research into market rates and my [X years of experience / specific skill], I was hoping we could get closer to [$X]. Is there flexibility there?"
+    },
+    {
+      "title": "If they say no to salary, negotiate benefits",
+      "body": "Signing bonus. Extra PTO days. Remote work flexibility. Earlier performance review date (so you can get a raise sooner). Relocation assistance. Professional development budget. Equity/stock. These are all negotiable and have real dollar value."
+    },
+    {
+      "title": "For a raise at your current job",
+      "body": "Document your wins — specific projects, outcomes, numbers. Research market rate for your role. Request a dedicated meeting (not a hallway conversation). Make the ask clearly.",
+      "script": "I'd like to discuss my compensation. Over the past [period], I've [specific accomplishment]. Based on market data, I'm hoping we can discuss bringing my salary to [$X]. Can we find time to talk?"
+    }
+  ],
+  "checklist": [
+    "Research your salary range on LinkedIn Salary and Glassdoor",
+    "Set your target number and your minimum acceptable number",
+    "Practice your counter-offer script out loud",
+    "Prepare your accomplishments list for current job negotiations",
+    "Get any agreement in writing before giving notice"
+  ],
+  "disclaimer": "Negotiation norms vary by industry and company. What matters most is knowing your worth and asking — the worst they can say is no.",
+  "relatedSlugs": ["start-a-401k", "understand-your-paycheck", "navigate-your-w4"]
+}

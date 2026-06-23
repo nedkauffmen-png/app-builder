@@ -1,0 +1,40 @@
+{
+  "slug": "get-renters-insurance",
+  "title": "Do I really need renters insurance?",
+  "category": "Housing",
+  "durationMin": 3,
+  "difficulty": "beginner",
+  "emoji": "🏠",
+  "summary": "Renters insurance costs about $15/month and can protect you from losing everything — including a lawsuit.",
+  "steps": [
+    {
+      "title": "What renters insurance actually covers",
+      "body": "Personal property: your laptop, phone, clothes, furniture if stolen or damaged by fire, water, or vandalism. Liability: if someone gets injured in your apartment and sues you, or you accidentally damage a neighbor's property. Additional living expenses: hotel costs if your apartment becomes uninhabitable."
+    },
+    {
+      "title": "What it doesn't cover",
+      "body": "Floods (separate flood insurance needed). Earthquakes (separate policy). Your roommate's stuff (they need their own policy). Your landlord's building (they have their own insurance — not your concern)."
+    },
+    {
+      "title": "How much coverage you need",
+      "body": "Make a quick inventory: phone, laptop, TV, clothes, furniture. Most people have $10,000–30,000 worth of stuff. Get at least $15,000 in personal property coverage. Liability coverage of $100,000 is standard and important."
+    },
+    {
+      "title": "How to get it (takes 10 minutes)",
+      "body": "Online options: Lemonade (starts at ~$5/mo, great app), Renters (State Farm, Allstate, USAA if military). Bundle with auto insurance for big discounts. Compare at Policygenius. Most policies are active same-day."
+    },
+    {
+      "title": "Document your stuff",
+      "body": "After you get insurance, walk through your apartment with your phone recording everything. Note serial numbers for electronics. Store the video and a list somewhere not in your apartment (email it to yourself). This makes claims much easier."
+    }
+  ],
+  "checklist": [
+    "Compare quotes on Lemonade or Policygenius",
+    "Get at least $15k personal property + $100k liability",
+    "Check if your landlord requires it (many do)",
+    "Bundle with auto insurance if you have a car",
+    "Record a video inventory of your belongings"
+  ],
+  "disclaimer": "Review your policy's exclusions and deductibles carefully. Coverage limits vary by policy.",
+  "relatedSlugs": ["read-a-lease", "move-in-checklist", "know-your-tenant-rights"]
+}

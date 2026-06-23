@@ -1,0 +1,39 @@
+{
+  "slug": "set-up-utilities",
+  "title": "How do I set up utilities in a new place?",
+  "category": "Housing",
+  "durationMin": 3,
+  "difficulty": "beginner",
+  "emoji": "💡",
+  "summary": "Setting up utilities before your move means you arrive to a working apartment instead of darkness and no internet.",
+  "steps": [
+    {
+      "title": "Find out what you're responsible for",
+      "body": "Read your lease — it lists which utilities the landlord covers (often water/sewer, sometimes heat) and which are your responsibility (usually electricity, internet, sometimes gas). Ask your landlord directly if anything is unclear. Don't assume."
+    },
+    {
+      "title": "Electricity",
+      "body": "Look up your address on your state's public utilities commission website, or Google '[city] electric company.' There's usually only one provider for your area (not much choice). Call or go online to open an account. Request transfer effective on your move-in date. You'll need: full name, new address, SSN, and move-in date."
+    },
+    {
+      "title": "Gas",
+      "body": "Similar to electricity — find your local gas utility, open an account online or by phone, set the start date to your move-in date. If you're in a cold-weather climate, confirm the heat works before winter arrives and that the pilot lights are lit."
+    },
+    {
+      "title": "Internet: the most important one",
+      "body": "Check availability at your new address on HighSpeedInternet.com or the providers' websites. Competition is limited in most areas. Common options: Comcast/Xfinity, AT&T, Spectrum, Frontier, or local ISPs. Call ahead — installation appointments can take 1–2 weeks. Ask about new customer deals and don't pay for equipment you can buy yourself (buy your own modem for ~$80, saves $15/mo in rental fees)."
+    },
+    {
+      "title": "Water, trash, and renter's insurance",
+      "body": "Water/sewer: usually the landlord's responsibility but you might pay a portion. Check your lease. Trash: usually included or handled by the building — ask about pickup day and where to put bins. Renter's insurance: worth setting up before you move anything in (takes 10 minutes online)."
+    }
+  ],
+  "checklist": [
+    "Check your lease for which utilities you owe",
+    "Set up electricity starting on move-in date",
+    "Book internet installation 1-2 weeks in advance",
+    "Transfer or start gas service",
+    "Get renters insurance before moving in"
+  ],
+  "relatedSlugs": ["move-in-checklist", "get-renters-insurance", "read-a-lease"]
+}
