@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-cream text-ink antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+  ::selection {
+    @apply bg-accent text-white;
+  }
+}
+
+@layer components {
+  .container-app {
+    @apply mx-auto w-full max-w-screen-sm px-4 sm:max-w-screen-md md:max-w-screen-lg;
+  }
+  .pill {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium;
+  }
+  .card {
+    @apply rounded-xl2 bg-white shadow-card ring-1 ring-black/5;
+  }
+  .prose-lesson {
+    @apply text-[17px] leading-relaxed text-ink/90;
+  }
+  .prose-lesson p {
+    @apply my-3;
+  }
+  .prose-lesson ul {
+    @apply my-3 list-disc pl-6;
+  }
+  .prose-lesson ol {
+    @apply my-3 list-decimal pl-6;
+  }
+  .prose-lesson code {
+    @apply rounded bg-ink/5 px-1.5 py-0.5 text-[0.9em];
+  }
+  .prose-lesson a {
+    @apply font-medium text-accent underline-offset-2 hover:underline;
+  }
+  .prose-lesson strong {
+    @apply font-semibold text-ink;
+  }
+  .prose-lesson blockquote {
+    @apply my-4 border-l-4 border-accent/60 bg-accent-soft/40 py-2 pl-4 italic;
+  }
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.snap-section {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
