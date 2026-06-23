@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Clock } from "lucide-react";
 import { CategoryPill } from "./CategoryPill";
 import { cn } from "@/lib/cn";
-import type { Lesson } from "@/lib/lessons";
+import type { Lesson } from "@/lib/lessons-shared";
 
 export function LessonCard({
   lesson,

@@ -4,7 +4,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { Markdown } from "./Markdown";
-import type { Lesson, LessonStep } from "@/lib/lessons";
+import { useCompleted } from "@/lib/library";
+import type { Lesson, LessonStep } from "@/lib/lessons-shared";
 
 type Card =
   | { kind: "intro"; lesson: Lesson }
@@ -12,7 +13,8 @@ type Card =
   | { kind: "checklist"; items: string[] }
   | { kind: "outro"; lesson: Lesson };
 
-export function StepScroller({ lesson }: { lesson: Lesson }) {
+export function StepScroller({ lesson, slug }: { lesson: Lesson; slug?: string }) {
+  const { markComplete } = useCompleted();
   const cards: Card[] = [
     { kind: "intro", lesson },
     ...lesson.steps.map<Card>((step, i) => ({
@@ -29,6 +31,8 @@ export function StepScroller({ lesson }: { lesson: Lesson }) {
 
   const containerRef = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
+  const outroIndex = cards.length - 1;
+  const lessonSlug = slug ?? lesson.slug;
 
   useEffect(() => {
     const el = containerRef.current;
@@ -39,7 +43,10 @@ export function StepScroller({ lesson }: { lesson: Lesson }) {
         entries.forEach((entry) => {
           if (entry.isIntersecting && entry.intersectionRatio > 0.6) {
             const idx = Number(entry.target.getAttribute("data-card"));
-            if (!Number.isNaN(idx)) setActive(idx);
+            if (!Number.isNaN(idx)) {
+              setActive(idx);
+              if (idx === outroIndex) markComplete(lessonSlug);
+            }
           }
         });
       },
@@ -47,7 +54,7 @@ export function StepScroller({ lesson }: { lesson: Lesson }) {
     );
     children.forEach((c) => observer.observe(c));
     return () => observer.disconnect();
-  }, [cards.length]);
+  }, [cards.length, outroIndex, lessonSlug, markComplete]);
 
   const scrollTo = useCallback((idx: number) => {
     const el = containerRef.current;

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { cn } from "@/lib/cn";
-import { getCategory } from "@/lib/lessons";
+import { getCategory } from "@/lib/lessons-shared";
 
 const CATEGORY_STYLES: Record<string, string> = {
   money: "bg-emerald-400/10 text-emerald-300 ring-emerald-400/20",
