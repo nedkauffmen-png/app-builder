@@ -3,6 +3,8 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { AttributionHandler } from "@/components/AttributionHandler";
 import { HeaderProfile } from "@/components/HeaderProfile";
+import { StreakBadge } from "@/components/StreakBadge";
+import { XPBar } from "@/components/XPBar";
 import "./globals.css";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://adulting.example.com";
@@ -63,10 +65,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </span>
               <span className="text-base font-semibold tracking-tight">Adulting</span>
             </Link>
-            <nav className="flex items-center gap-1 text-sm text-zinc-300">
+            <nav className="flex items-center gap-2 text-sm text-zinc-300">
+              <StreakBadge />
+              <XPBar compact />
+              <Link
+                href="/progress"
+                className="hidden rounded-full px-2.5 py-1.5 hover:bg-white/5 sm:inline-flex"
+                aria-label="Progress"
+              >
+                📈
+              </Link>
               <Link
                 href="/friends"
-                className="rounded-full px-3 py-1.5 hover:bg-white/5"
+                className="hidden rounded-full px-3 py-1.5 hover:bg-white/5 sm:inline-flex"
               >
                 Friends
               </Link>
@@ -85,8 +96,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               Educational only. Nothing here is legal, tax, or medical advice. For big
               decisions, talk to a licensed professional.
             </p>
-            <p className="mt-1">
-              Made with care · <Link className="underline" href="/">Home</Link>
+            <p className="mt-1 flex flex-wrap gap-x-3 gap-y-1">
+              <Link className="underline" href="/">Home</Link>
+              <Link className="underline" href="/challenges">Challenges</Link>
+              <Link className="underline" href="/progress">Progress</Link>
+              <Link className="underline" href="/onboarding">My Plan</Link>
+              <Link className="underline" href="/friends">Friends</Link>
             </p>
           </footer>
         </div>

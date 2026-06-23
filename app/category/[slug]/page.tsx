@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ChevronLeft } from "lucide-react";
 import { LessonCard } from "@/components/LessonCard";
 import { CATEGORIES, getCategory, getLessonsByCategory } from "@/lib/lessons";
+// CATEGORIES now includes "career" and "relationships"; generateStaticParams covers all of them
 
 type Params = { slug: string };
 

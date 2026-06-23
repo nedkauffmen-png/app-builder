@@ -4,17 +4,26 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { Markdown } from "./Markdown";
+import { QuizCard } from "./QuizCard";
+import { XPToast } from "./XPBar";
 import { useCompleted } from "@/lib/library";
+import { useXP, XP_REWARDS } from "@/lib/xp";
+import { useStreak } from "@/lib/streak";
 import type { Lesson, LessonStep } from "@/lib/lessons-shared";
 
 type Card =
   | { kind: "intro"; lesson: Lesson }
   | { kind: "step"; step: LessonStep; index: number; total: number }
+  | { kind: "quiz"; lesson: Lesson }
   | { kind: "checklist"; items: string[] }
   | { kind: "outro"; lesson: Lesson };
 
 export function StepScroller({ lesson, slug }: { lesson: Lesson; slug?: string }) {
   const { markComplete } = useCompleted();
+  const { award, alreadyAwarded } = useXP();
+  const { recordActivity } = useStreak();
+  const [xpToast, setXpToast] = useState<number | null>(null);
+
   const cards: Card[] = [
     { kind: "intro", lesson },
     ...lesson.steps.map<Card>((step, i) => ({
@@ -23,6 +32,7 @@ export function StepScroller({ lesson, slug }: { lesson: Lesson; slug?: string }
       index: i,
       total: lesson.steps.length,
     })),
+    ...(lesson.quiz ? [{ kind: "quiz" as const, lesson }] : []),
     ...(lesson.checklist && lesson.checklist.length > 0
       ? [{ kind: "checklist" as const, items: lesson.checklist }]
       : []),
@@ -45,7 +55,17 @@ export function StepScroller({ lesson, slug }: { lesson: Lesson; slug?: string }
             const idx = Number(entry.target.getAttribute("data-card"));
             if (!Number.isNaN(idx)) {
               setActive(idx);
-              if (idx === outroIndex) markComplete(lessonSlug);
+              if (idx === outroIndex) {
+                markComplete(lessonSlug);
+                recordActivity();
+                const xpKey = `lesson:${lessonSlug}`;
+                if (!alreadyAwarded(xpKey)) {
+                  const amount = lesson.xp ?? XP_REWARDS.LESSON_COMPLETE;
+                  award(amount, xpKey);
+                  setXpToast(amount);
+                  setTimeout(() => setXpToast(null), 2500);
+                }
+              }
             }
           }
         });
@@ -54,7 +74,8 @@ export function StepScroller({ lesson, slug }: { lesson: Lesson; slug?: string }
     );
     children.forEach((c) => observer.observe(c));
     return () => observer.disconnect();
-  }, [cards.length, outroIndex, lessonSlug, markComplete]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [cards.length, outroIndex, lessonSlug]);
 
   const scrollTo = useCallback((idx: number) => {
     const el = containerRef.current;
@@ -65,6 +86,11 @@ export function StepScroller({ lesson, slug }: { lesson: Lesson; slug?: string }
 
   return (
     <div className="relative">
+      {xpToast && (
+        <div className="fixed bottom-6 left-1/2 z-50 -translate-x-1/2 animate-bounce">
+          <XPToast amount={xpToast} />
+        </div>
+      )}
       {/* Progress bar */}
       <div className="sticky top-[57px] z-20 mx-4 -mb-1 flex gap-1 pt-2">
         {cards.map((_, i) => (
@@ -95,6 +121,21 @@ export function StepScroller({ lesson, slug }: { lesson: Lesson; slug?: string }
               {card.kind === "intro" && <IntroCard lesson={card.lesson} />}
               {card.kind === "step" && (
                 <StepCard step={card.step} index={card.index} total={card.total} />
+              )}
+              {card.kind === "quiz" && card.lesson.quiz && (
+                <QuizCard
+                  quiz={card.lesson.quiz}
+                  onResult={(correct) => {
+                    if (correct) {
+                      const qKey = `quiz:${card.lesson.slug}`;
+                      if (!alreadyAwarded(qKey)) {
+                        award(XP_REWARDS.QUIZ_CORRECT, qKey);
+                        setXpToast(XP_REWARDS.QUIZ_CORRECT);
+                        setTimeout(() => setXpToast(null), 2500);
+                      }
+                    }
+                  }}
+                />
               )}
               {card.kind === "checklist" && <ChecklistCard items={card.items} />}
               {card.kind === "outro" && <OutroCard lesson={card.lesson} />}
