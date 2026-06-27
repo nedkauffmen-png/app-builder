@@ -5,6 +5,8 @@ import 'package:google_fonts/google_fonts.dart';
 import 'models/blueprint_model.dart';
 import 'models/sector_model.dart';
 import 'providers/game_state_provider.dart';
+import 'screens/home_screen.dart';
+import 'screens/pricing_screen.dart';
 import 'screens/dashboard_screen.dart';
 import 'screens/logistics_screen.dart';
 import 'screens/ship_yard_screen.dart';
@@ -16,8 +18,22 @@ import 'theme/app_theme.dart';
 // ─── Router Definition ─────────────────────────────────────────────────────
 
 final _router = GoRouter(
-  initialLocation: '/dashboard',
+  // Landing page is the home screen; authenticated users can deep-link
+  // directly into the shell via any /dashboard, /logistics, etc. path.
+  initialLocation: '/',
   routes: [
+    // ── Home page (full-screen, no bottom nav) ────────────────────────────
+    GoRoute(
+      path: '/',
+      builder: (context, state) => const HomeScreen(),
+    ),
+
+    // ── Pricing page (full-screen, no bottom nav) ─────────────────────────
+    GoRoute(
+      path: '/pricing',
+      builder: (context, state) => const PricingScreen(),
+    ),
+
     // ── Main shell (5-tab bottom nav) ─────────────────────────────────────
     ShellRoute(
       builder: (context, state, child) => _AppShell(
