@@ -1,0 +1,44 @@
+{
+  "slug": "negotiate-rent",
+  "title": "How do I negotiate my rent?",
+  "category": "housing",
+  "durationMin": 4,
+  "difficulty": "beginner",
+  "summary": "Landlords almost always have a little room to move. You just have to ask — politely, with evidence, and at the right time.",
+  "tags": ["rent", "negotiation", "renewal"],
+  "steps": [
+    {
+      "title": "Time it right",
+      "body": "The best moments to negotiate:\n\n- **Renewal time** — start 60–75 days before your lease ends\n- **Slow seasons** — late fall and winter, when fewer people are moving\n- **When a unit's been listed a while** — every empty week costs the landlord more than a small discount costs you"
+    },
+    {
+      "title": "Do 15 minutes of homework",
+      "body": "Open Zillow, Apartments.com, and Facebook Marketplace. Find **3 comparable units** in your building or within 10 blocks: same bedroom count, similar square footage. Screenshot the listings and prices. That's your evidence."
+    },
+    {
+      "title": "Lead with value, not complaints",
+      "body": "Landlords care about two things: **predictable income** and **low turnover**. Frame yourself as both: on-time payments, no complaints, planning to stay another year. *Then* bring the comps."
+    },
+    {
+      "title": "Use a script",
+      "body": "Copy-paste and edit:\n\n> Hi [name], thanks for sending the renewal. I'd love to stay another year. I've been comparing rents in the area and similar 1-bedrooms are listing for $X–$Y (links below). Would you consider matching at $Z? I'm a quiet, on-time tenant and I'd rather stay than move. Happy to sign for 12 or 18 months.\n\nAttach the screenshots. Send it as an email so there's a paper trail."
+    },
+    {
+      "title": "Have a fallback ask",
+      "body": "If they won't drop the rent, ask for value that costs them less:\n\n- One free month spread across the lease (e.g., 13 months for the price of 12)\n- Free parking, storage, or a pet fee waiver\n- New appliance or in-unit laundry\n- A shorter lease without the early-termination fee\n\nAnything that drops your *effective* monthly cost is a win."
+    },
+    {
+      "title": "Be ready to walk — even if you don't",
+      "body": "Quietly check 3–5 other listings before you ask. You sound more confident when you actually have options. If they say no, you can still stay — but they don't need to know that."
+    }
+  ],
+  "checklist": [
+    "I pulled 3 comparable listings with screenshots",
+    "I sent the ask in writing (email or portal message)",
+    "I have a fallback ask if they say no on rent",
+    "I started the conversation 60+ days before renewal"
+  ],
+  "disclaimer": "Rent-control and rent-stabilization laws (NYC, LA, parts of NJ, etc.) change what landlords can charge. Check your local rules before negotiating.",
+  "relatedSlugs": ["read-a-lease"],
+  "updatedAt": "2025-01-15"
+}

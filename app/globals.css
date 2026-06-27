@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0b0b10;
+  --color-bg-soft: #14141c;
+  --color-surface: #1b1b26;
+  --color-border: #2a2a38;
+  --color-text: #f5f5f7;
+  --color-muted: #a1a1aa;
+  --color-brand: #ff5a8a;
+  --color-brand-soft: #ffd6e2;
+  --color-accent: #7c5cff;
+  --color-success: #34d399;
+  --color-warn: #fbbf24;
+
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(124, 92, 255, 0.18), transparent 60%),
+      radial-gradient(900px 500px at -10% 10%, rgba(255, 90, 138, 0.16), transparent 60%),
+      var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    min-height: 100dvh;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Hide scrollbars on the step scroller but keep scroll usable */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+
+  /* Safe-area padding helpers for mobile */
+  .pb-safe {
+    padding-bottom: max(env(safe-area-inset-bottom), 1rem);
+  }
+  .pt-safe {
+    padding-top: max(env(safe-area-inset-top), 0.5rem);
+  }
+}
+
+@layer components {
+  .prose-lesson {
+    @apply text-[17px] leading-relaxed text-zinc-100;
+  }
+  .prose-lesson p {
+    @apply mb-3;
+  }
+  .prose-lesson ul {
+    @apply list-disc pl-5 space-y-1 mb-3;
+  }
+  .prose-lesson ol {
+    @apply list-decimal pl-5 space-y-1 mb-3;
+  }
+  .prose-lesson a {
+    @apply text-pink-300 underline underline-offset-2 hover:text-pink-200;
+  }
+  .prose-lesson code {
+    @apply rounded bg-zinc-800 px-1.5 py-0.5 text-[0.95em];
+  }
+  .prose-lesson blockquote {
+    @apply border-l-4 border-pink-400/60 pl-3 italic text-zinc-300;
+  }
+  .prose-lesson strong {
+    @apply text-white;
+  }
+}

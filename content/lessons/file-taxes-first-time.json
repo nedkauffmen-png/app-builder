@@ -1,0 +1,49 @@
+{
+  "slug": "file-taxes-first-time",
+  "title": "How do I file my taxes for the first time?",
+  "category": "money",
+  "durationMin": 6,
+  "difficulty": "beginner",
+  "summary": "If you have one W-2 job and no weird situations, filing your federal taxes takes about an hour and is free. Here's the plan.",
+  "tags": ["taxes", "w2", "irs", "first-time"],
+  "steps": [
+    {
+      "title": "Wait for your tax documents",
+      "body": "Employers must send your **W-2** by January 31. If you had a side gig that paid you $600+, you may also get a **1099-NEC**. Banks send **1099-INT** for interest. Don't file until they're all in — check email *and* paper mail."
+    },
+    {
+      "title": "Gather the basics",
+      "body": "You need:\n\n- Your Social Security number\n- Your W-2(s) and any 1099s\n- Last year's return (if you filed)\n- Your bank routing + account number (for direct deposit refunds)\n- A way to verify your identity (driver's license usually works)"
+    },
+    {
+      "title": "Pick free software — really, free",
+      "body": "If you make under the IRS Free File income limit (around $79k AGI in recent years), use **IRS Free File** at irs.gov/freefile. It's the official program.\n\nAlso free for simple returns: **FreeTaxUSA** (free federal, ~$15 state) and **Cash App Taxes** (free federal *and* state).\n\nAvoid the upsell traps in the bigger paid apps if your return is simple."
+    },
+    {
+      "title": "Answer the questions honestly and slowly",
+      "body": "The software walks you through it. The two most-missed things for first-timers:\n\n- **Can someone claim you as a dependent?** If your parents still claim you, check yes — you can't claim yourself.\n- **Did you live in more than one state?** You may owe state taxes in both."
+    },
+    {
+      "title": "Decide: standard or itemized",
+      "body": "For almost every first-time filer, take the **standard deduction**. Itemizing only beats it if you have a mortgage, big medical bills, or large charitable donations. The software will pick the bigger one automatically — don't overthink it."
+    },
+    {
+      "title": "File electronically and set up direct deposit",
+      "body": "E-file is faster, safer, and gets you a refund in about 21 days. Pick **direct deposit** to your bank. Save the confirmation email *and* the PDF of your return — you'll need it next year and if you apply for student loans, a mortgage, or an apartment."
+    },
+    {
+      "title": "If you owe money, don't panic",
+      "body": "You can pay directly at **irs.gov/payments** (free from your bank account). If you can't pay the full amount, file anyway and set up a **payment plan** online — late filing penalties are much worse than late payment penalties."
+    }
+  ],
+  "checklist": [
+    "I have all my W-2s and 1099s",
+    "I picked a free filing option",
+    "I answered the dependent question correctly",
+    "I e-filed and got a confirmation",
+    "I saved a PDF of my return"
+  ],
+  "disclaimer": "This is general information, not tax advice. If you have self-employment income, crypto, multiple states, or anything unusual, talk to a CPA or use a paid product with live help.",
+  "relatedSlugs": ["read-pay-stub"],
+  "updatedAt": "2025-01-15"
+}

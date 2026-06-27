@@ -1,0 +1,44 @@
+{
+  "slug": "read-pay-stub",
+  "title": "How do I read my pay stub?",
+  "category": "money",
+  "durationMin": 3,
+  "difficulty": "beginner",
+  "summary": "Your pay stub answers: where did my money actually go? Here's what each line means, in plain English.",
+  "tags": ["paycheck", "w2", "deductions"],
+  "steps": [
+    {
+      "title": "Gross vs. net — start here",
+      "body": "**Gross pay** is what you earned this period before anything is taken out. **Net pay** is what hits your bank account.\n\nThe difference between them is where this whole stub gets interesting."
+    },
+    {
+      "title": "Federal taxes",
+      "body": "Two lines you'll see:\n\n- **Federal Income Tax** — based on the W-4 you filled out on day one. Too much withheld = big refund (you're loaning the government money for free). Too little = you owe in April.\n- **FICA / Social Security + Medicare** — flat 7.65% combined. You can't change this."
+    },
+    {
+      "title": "State and local taxes",
+      "body": "If your state has an income tax, you'll see **State Income Tax**. Some cities (NYC, Philly, etc.) also charge **local income tax**. Texas, Florida, Tennessee, and a few others have no state income tax."
+    },
+    {
+      "title": "Pre-tax deductions (the good ones)",
+      "body": "These come out **before** taxes, which lowers what you owe:\n\n- **401(k) / 403(b)** retirement contributions\n- **Health, dental, vision insurance premiums**\n- **HSA or FSA** (medical savings)\n- **Commuter / transit benefits**\n\nIf your employer matches your 401(k), contributing at least up to the match is the closest thing to free money you'll see on this stub."
+    },
+    {
+      "title": "Post-tax deductions",
+      "body": "These come out **after** taxes:\n\n- Roth 401(k) contributions\n- Disability insurance\n- Garnishments (child support, court orders)\n- Union dues"
+    },
+    {
+      "title": "YTD — the most useful column",
+      "body": "**Year-to-Date** shows totals from January 1. Use it to:\n\n- See if you're on track for your 401(k) max (this year: see your plan)\n- Predict your W-2 wages\n- Catch errors early — if your YTD federal tax looks tiny, your W-4 may be off"
+    }
+  ],
+  "checklist": [
+    "I can find my gross and net pay",
+    "I know which line is my retirement contribution",
+    "I checked my YTD totals against what I expected",
+    "I know if I'm getting my full employer 401(k) match"
+  ],
+  "disclaimer": "If anything on your stub looks wrong, contact your employer's payroll team in writing within the same pay period — it's much harder to fix months later.",
+  "relatedSlugs": ["file-taxes-first-time"],
+  "updatedAt": "2025-01-15"
+}

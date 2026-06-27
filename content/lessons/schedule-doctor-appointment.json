@@ -1,0 +1,45 @@
+{
+  "slug": "schedule-doctor-appointment",
+  "title": "How do I schedule a doctor's appointment as an adult?",
+  "category": "health",
+  "durationMin": 4,
+  "difficulty": "beginner",
+  "summary": "You don't need a parent and you don't need to be sick. Here's how to get on a doctor's calendar without spiraling.",
+  "tags": ["healthcare", "insurance", "primary care"],
+  "steps": [
+    {
+      "title": "Find out what insurance you have",
+      "body": "Pull out your **insurance card** (physical or in your insurer's app). You need:\n\n- **Member ID**\n- **Group number**\n- The insurance company's name\n- The plan name (HMO, PPO, EPO — this matters)\n\nNo card? Log in to your insurer's website. Still nothing? Call your job's HR or your parent's plan administrator."
+    },
+    {
+      "title": "Find an in-network primary care doctor (PCP)",
+      "body": "Go to your insurer's website → \"Find a doctor.\" Filter for:\n\n- **In-network** (out-of-network can cost 3–10x more)\n- **Primary Care** or **Family Medicine** or **Internal Medicine**\n- Accepting new patients\n- Within a reasonable distance\n\nSort by reviews if you want, but \"accepting new patients\" is the real filter."
+    },
+    {
+      "title": "Call (yes, call) to book",
+      "body": "Online booking is hit or miss. Calling almost always works. Use this script:\n\n> Hi, I'm a new patient and I'd like to schedule a **new patient visit** or **annual physical**. I have [insurance name], member ID [number]. Do you accept this plan, and when is your next available appointment?\n\nAsk: *\"Will this visit be covered as preventive care?\"* Annual physicals usually are — meaning **$0 out of pocket**."
+    },
+    {
+      "title": "Prep the day before",
+      "body": "Write down:\n\n- Any medications you take (name + dose)\n- Allergies\n- Family history of major conditions (diabetes, heart disease, cancer)\n- 1–3 things you actually want to ask about\n\nBring your insurance card and a photo ID. Eat normally unless they specifically said to fast for bloodwork."
+    },
+    {
+      "title": "Know what \"covered\" actually means",
+      "body": "Three numbers to understand on any bill:\n\n- **Copay** — flat fee per visit (e.g., $25)\n- **Deductible** — what you pay before insurance kicks in\n- **Coinsurance** — your % share after the deductible\n\nIf you get a surprise bill, **call the insurer first**, then the provider's billing office. Mistakes are common and often reversible."
+    },
+    {
+      "title": "Save your portal login",
+      "body": "After your visit you'll get access to a **patient portal** (MyChart, Athena, FollowMyHealth, etc.). Save the login. That's where your lab results, prescriptions, and visit notes live forever."
+    }
+  ],
+  "checklist": [
+    "I have my insurance member ID and group number",
+    "I confirmed the doctor is in-network",
+    "I asked if the visit is preventive (likely $0)",
+    "I have a list of medications and questions ready",
+    "I saved my patient portal login"
+  ],
+  "disclaimer": "This is not medical advice. If you're having an emergency, call 911 or go to the nearest ER — don't wait for an appointment.",
+  "relatedSlugs": [],
+  "updatedAt": "2025-01-15"
+}
